@@ -1,0 +1,41 @@
+﻿/* Minimal stylesheet to restore local layout when compiled CSS is missing */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;font-family:'Poppins',Inter,Segoe UI,Helvetica,Arial,sans-serif;background:#f8fafc;color:#0f172a;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:#4f46e5;text-decoration:underline}
+img{max-width:100%;display:block}
+header{padding:28px 24px;display:flex;align-items:center;gap:24px}
+.site-logo{height:96px}
+nav{background:transparent;padding:8px 12px}
+.nav-container{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;min-height:84px}
+.nav-brand{display:flex;align-items:center}
+.nav-logo{height:88px}
+.nav-toggle{display:none;border:0;background:transparent;cursor:pointer;padding:8px}
+.nav-toggle span{display:block;width:22px;height:3px;background:#94a3b8;margin:4px 0;border-radius:2px}
+.nav-links{list-style:none;display:flex;gap:12px;margin-left:auto;padding:0}
+.nav-links li{display:inline-block}
+.nav-links a{display:inline-block;padding:8px 12px;border-radius:8px;background:transparent;color:#374151;font-weight:600}
+.nav-links a:hover{background:rgba(79,70,229,0.06)}
+.nav-links a.active{background:linear-gradient(90deg,#6366f1,#8b5cf6);color:#fff}
+
+@media (max-width:880px){
+	.nav-toggle{display:block;margin-left:auto}
+	.nav-links{position:fixed;right:12px;top:76px;flex-direction:column;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 20px rgba(15,23,42,0.08);display:none}
+	.nav-links.active{display:flex}
+}
+.container{max-width:1100px;margin:0 auto;padding:40px 20px}
+.hero-section{margin-top:40px;padding:60px 24px;background:linear-gradient(180deg,#fff,#f9fafb);border-radius:14px}
+.hero-section h1{font-size:44px;color:#6b21a8;font-weight:800}
+.policy-container{font-size:16px;color:#374151}
+.policy-header h1{font-size:32px;font-weight:700}
+.policy-header p{color:#6b7280;font-weight:600}
+.policy-section h2{font-size:20px;font-weight:700}
+.policy-section h3{font-size:16px;font-weight:600}
+.hero-cta{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:#6366f1;color:white;font-weight:700}
+.btn.ghost{background:transparent;color:#6366f1;border:1px solid rgba(99,102,241,0.12)}
+.footer{padding:24px;text-align:center;color:#6b7280;font-size:14px}
+/* Responsive tweaks */
+@media (max-width:880px){.nav-logo{height:64px}}
+@media (max-width:720px){header{flex-direction:column;align-items:flex-start}.site-logo{height:72px}nav ul{flex-wrap:wrap}}
+
+

@@ -1,0 +1,660 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PDF to JPG Converter Online Free | Convert PDF to Image</title>
+  <meta name="description" content="Convert PDF to JPG online for free. Also export PDF pages to PNG, WebP and more directly in your browser. Private, fast, mobile-friendly, and no upload required.">
+  <link rel="canonical" href="https://gsdocseva.com/convert-pdf.html">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="PDF to JPG Converter Online — GS DocSeva">
+  <meta property="og:description" content="Convert PDF to JPG online free. Export PDF pages to PNG, JPG, WebP and AVIF in your browser. No uploads, private and fast.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gsdocseva.com/convert-pdf.html">
+  <meta property="og:image" content="https://gsdocseva.com/images/gs-logo-horizontal.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PDF to JPG Converter Online — GS DocSeva">
+  <meta name="twitter:description" content="Convert PDF to JPG online free. Export PDF pages to PNG, JPG, WebP and AVIF in your browser. No uploads, private and fast.">
+  <meta name="twitter:image" content="https://gsdocseva.com/images/gs-logo-horizontal.png">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicons/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preload" as="image" href="/images/gs-logo-horizontal.png">
+  <link rel="stylesheet" href="style.min.css">
+  <style>
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;color:#0b1f4d;background:linear-gradient(180deg,#f8fafc 0%,#f3f7ff 60%);-webkit-font-smoothing:antialiased}
+    main{background:transparent;padding:18px 12px}
+    #pdfDropArea{transition:all .12s ease;background:#ffffff;padding:18px;border-radius:10px;border:1px dashed #e6edf3;min-height:110px;display:flex;flex-direction:column;justify-content:center}
+    #pdfDropArea:hover{box-shadow:0 4px 18px rgba(16,24,40,0.06)}
+    #pdfToImgStatus{color:#374151;font-size:14px}
+    #pdfFileName{color:#4b5563;font-size:13px;margin-top:6px}
+    #originalPreviewBox{min-height:260px;border-radius:12px;padding:14px;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:auto}
+    #originalPreviewBox img{max-width:100%;max-height:280px;border-radius:8px;box-shadow:0 10px 30px rgba(15,23,42,0.08);display:block;margin:6px auto}
+    #thumbnailStrip{display:flex;gap:8px;margin-top:8px;overflow-x:auto;padding-bottom:6px}
+    #thumbnailStrip img{height:84px;border-radius:6px;border:1px solid rgba(15,23,42,0.06);background:#fff}
+    #pdfToImgBanner{font-size:13px}
+    button{font-weight:600}
+    @media(max-width:880px){ aside{width:100%} section{flex-direction:column} }
+    /* Site header/container alignment (match other pages like resize.html) */
+    .nav-container{display:flex;align-items:center;justify-content:flex-start;max-width:1380px;margin:0 auto;padding:8px 18px;min-height:84px}
+    .nav-logo { height: 88px !important; max-width: none !important; width: auto !important; object-fit: contain; transition: transform .12s ease; }
+    .nav-logo:hover{ transform: scale(1.02); }
+    .nav-center{flex:1;text-align:center;font-weight:900;color:#0b1f4d;margin-left:8px;font-size:20px;padding:8px 12px;border-radius:999px;background:linear-gradient(135deg,#dbeafe 0%,#e0f2fe 45%,#ede9fe 100%);border:1px solid #bfdbfe;box-shadow:0 8px 20px rgba(59,130,246,0.12);}
+    /* Tool card and three-column layout */
+    /* Remove outer white backdrop so working area cards stand on the page background */
+    .tool-card{background:transparent;border:none;border-radius:14px;padding:6px;max-width:1280px;margin:18px auto}
+    .three-col{display:grid;grid-template-columns:440px 460px 360px;gap:22px;align-items:start;justify-content:center}
+    .upload-card{background:#fff;border-radius:14px;padding:14px;box-shadow:0 18px 50px rgba(15,23,42,0.06);display:flex;align-items:stretch;justify-content:center}
+    .preview-card{background:#fff;border-radius:14px;padding:14px;box-shadow:0 18px 50px rgba(15,23,42,0.06);display:flex;align-items:stretch;justify-content:center}
+    .preview-panel{padding:18px;border-radius:14px;border:1px solid rgba(15,23,42,0.04);background:linear-gradient(180deg,#ffffff,#fbfdff);position:relative;box-shadow:0 18px 48px rgba(14,39,88,0.06);overflow:hidden}
+    .preview-panel h3{margin:0 0 10px 0;text-align:center;font-size:18px;font-weight:900;color:#0b1f4d;letter-spacing:-0.2px}
+    .preview-panel .pill{display:inline-block;padding:8px 18px;border-radius:999px;background:#eef6ff;border:1px solid #dbeafe;color:#2563eb;font-weight:800;margin-bottom:10px}
+    .floating-download{position:absolute;right:22px;bottom:22px;z-index:30;padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,#6366f1,#4f46e5);color:#fff;border:none;box-shadow:0 10px 30px rgba(79,70,229,0.18);font-weight:800;cursor:pointer}
+    #originalPreviewBox{min-height:380px;border-radius:12px;padding:18px;background:radial-gradient(1200px 200px at 10% 10%,rgba(79,70,229,0.04),transparent),linear-gradient(180deg,#ffffff,#fbfdff);display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid rgba(79,70,229,0.05)}
+    .preview-frame{background:linear-gradient(180deg,#ffffff,#fbfdff);padding:10px;border-radius:10px;border:1px solid rgba(15,23,42,0.04);box-shadow:0 18px 40px rgba(14,39,88,0.06);display:flex;align-items:center;justify-content:center;max-width:100%;max-height:520px}
+    #thumbnailStrip{display:flex;gap:10px;align-items:center;justify-content:flex-start;padding:8px;overflow-x:auto}
+    #thumbnailStrip img{height:72px;border-radius:8px;border:2px solid transparent;background:#fff;padding:6px;transition:transform .15s ease,box-shadow .15s ease,border-color .12s ease;cursor:pointer}
+    #thumbnailStrip img:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 12px 30px rgba(37,99,235,0.10)}
+    #thumbnailStrip img.selected{border-color:#4f46e5;box-shadow:0 14px 40px rgba(79,70,229,0.14);transform:translateY(-6px) scale(1.05)}
+    #thumbnailStrip{padding:8px}
+    .preview-panel .badge{display:inline-block;padding:6px 10px;background:#f8fafc;border-radius:999px;border:1px solid #e6edf3;font-weight:700;margin-bottom:8px}
+    #originalPreviewBox{background:linear-gradient(180deg,#ffffff,#fbfdff);display:flex;align-items:center;justify-content:center;overflow:hidden}
+    #originalPreviewBox img{width:100%;height:auto;max-height:520px;object-fit:contain;border-radius:6px}
+    /* placeholder when no preview available */
+    .original-empty{color:#6b7280;font-size:15px;padding:18px 24px;text-align:center}
+
+    /* make control panel visually lighter */
+    .control-panel{background:linear-gradient(180deg,#ffffff,#fbfdff);border:1px solid rgba(15,23,42,0.04);}
+    .control-panel .panel-header{border-radius:8px;padding:10px}
+    .btn{border-radius:10px;padding:10px 12px}
+    .upload-panel{display:flex;align-items:center;justify-content:center;padding:28px;border-radius:12px;border:2px dashed #e6edf3;min-height:260px;background:linear-gradient(180deg,#fbfdff,#ffffff)}
+    .upload-panel:hover{box-shadow:0 16px 40px rgba(59,130,246,0.08);border-color:#cfe6ff}
+    .upload-inner{text-align:center;color:#6b7280}
+    .control-panel{border-radius:12px;border:2px solid #cfe6ff;padding:14px;background:linear-gradient(180deg,#f8fbff,#ffffff)}
+    .control-panel .panel-header{background:linear-gradient(90deg,#4f46e5,#3b82f6);color:#fff;padding:12px;border-radius:10px;text-align:center;font-weight:800;margin-bottom:14px}
+    .control-panel select{width:100%;padding:12px;margin-bottom:12px;border-radius:8px;border:1px solid #cbd5e1}
+    .control-panel .btn{display:block;width:100%;padding:12px;border-radius:8px;border:none;font-weight:700;color:#fff;margin-bottom:10px;cursor:pointer;box-shadow:0 10px 30px rgba(59,130,246,0.12)}
+    .btn-primary{background:linear-gradient(90deg,#6366f1,#3b82f6)}
+    .btn-green{background:linear-gradient(90deg,#34d399,#10b981)}
+    .btn-red{background:linear-gradient(90deg,#ef4444,#dc2626);box-shadow:0 10px 30px rgba(239,68,68,0.12)}
+    @media (max-width:980px){
+      .three-col{grid-template-columns:1fr; }
+      .preview-panel{order:1}
+      .preview-card{display:none}
+      .upload-panel{order:2}
+      .control-panel{order:3}
+      #originalPreviewBox img{max-height:260px}
+      .nav-logo { height: 64px !important; }
+    }
+
+    /* Mobile / small-screen tweaks for preview area */
+    @media (max-width:900px){
+      .preview-panel{padding:10px;border-radius:12px}
+      .nav-container{min-height:72px;padding:8px 10px}
+      .preview-toolbar{flex-direction:column;align-items:stretch;gap:8px}
+      .preview-controls{width:100%;justify-content:space-between}
+      .page-badge{font-size:14px;padding:8px 12px}
+      #originalPreviewBox{min-height:220px;padding:10px}
+      .preview-frame{max-height:360px;padding:6px}
+      #originalPreviewBox img{max-height:320px}
+      .original-empty{font-size:14px;padding:12px}
+      #thumbnailStrip img{height:56px}
+      #thumbnailStrip{gap:8px}
+      .floating-download{right:12px;bottom:12px;padding:8px 10px}
+      .preview-spinner{width:56px;height:56px}
+      .nav-logo{height:64px !important}
+      .nav-center{font-size:16px;padding:6px 10px}
+      .nav-links{display:none}
+      .nav-toggle{display:block}
+      .ctrl-btn{flex:1;padding:12px;border-radius:10px}
+      .ctrl-btn + .ctrl-btn{margin-left:6px}
+      .preview-controls{display:flex;gap:6px}
+      .btn{width:100%}
+      .preview-toolbar > .preview-controls{margin-top:6px}
+      .floating-download{display:block}
+      /* hide thumbnail strip on small screens until a preview is ready */
+      #thumbnailStrip{display:none !important}
+    }
+
+    @media (max-width:420px){
+      .preview-toolbar{gap:6px}
+      #originalPreviewBox img{max-height:240px}
+      #thumbnailStrip img{height:48px}
+      .ctrl-btn{padding:10px 8px;font-size:15px}
+      .page-badge{font-size:13px}
+      .thumbnail-scroll{scroll-snap-type:x mandatory}
+      #thumbnailStrip img{scroll-snap-align:center}
+    }
+
+    /* Improve touch target spacing */
+    @media (pointer:coarse){
+      .ctrl-btn, .btn{padding:14px 12px}
+      #thumbnailStrip img{height:64px}
+      .page-badge{padding:10px 14px}
+    }
+
+    /* Upload panel emphasis on page load */
+    .upload-panel{position:relative;z-index:40}
+    .pulse{animation:pdf-pulse 2.2s ease-in-out;box-shadow:0 14px 40px rgba(99,102,241,0.16)}
+    @keyframes pdf-pulse{0%{transform:translateY(0) scale(1)}25%{transform:translateY(-6px) scale(1.02)}50%{transform:translateY(0) scale(1)}75%{transform:translateY(-3px) scale(1.01)}100%{transform:translateY(0) scale(1)}}
+
+    /* Steps banner shown at the top of converter pages */
+    .steps-banner {
+      max-width: 1180px;
+      margin: 10px auto;
+      background: linear-gradient(90deg,#e6f0ff,#f0f7ff);
+      border: 1px solid #cfe3ff;
+      padding: 8px 12px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(14,39,88,0.04);
+      display: flex;
+      justify-content: center;
+    }
+
+    .steps-inner { display:flex; gap:14px; align-items:center; color:#0b1f4d; font-weight:800; font-size:14px; }
+    .step { display:flex; align-items:center; gap:8px; background: transparent; padding:6px 10px; border-radius:8px; }
+    .step-num { display:inline-flex; width:22px; height:22px; background:#3b82f6; color:#fff; align-items:center; justify-content:center; border-radius:5px; font-weight:900; font-size:12px; }
+    .step-label { color:#08306b; }
+    .step-sep { color:#1f2937; opacity:0.6; font-weight:800; }
+
+    @media(max-width:900px){
+      .steps-inner{flex-wrap:wrap; justify-content:center; gap:10px;}
+      .steps-banner{margin:10px 12px;}
+      .steps-inner .step{padding:6px 8px;}
+      .step-label{font-size:13px;}
+    }
+
+    /* Hero styles removed; page hero moved/omitted per user request */
+
+    /* Nav link styles (small, match other pages) */
+    .nav-links{list-style:none;margin:0;padding:0;display:flex;gap:12px;align-items:center}
+    .nav-links li a{color:#0f172a;font-weight:700;padding:8px 10px;border-radius:8px;text-decoration:none}
+    .nav-links li a.active{background:linear-gradient(135deg,#e9e7ff,#e6f0ff);color:#2b2358}
+    .nav-toggle{display:none;background:transparent;border:none}
+    @media(max-width:900px){ .nav-links{display:none} .nav-toggle{display:block} }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <img src="images/gs-logo-horizontal.png" alt="GS DocSeva logo — PDF tools" class="nav-logo" width="220" height="96">
+      </a>
+      <div class="nav-center">PDF → Image</div>
+        <div class="nav-mobile-title"></div>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="exam-prep.html">Exam Prep</a></li>
+        <li><a href="resize.html">Resize</a></li>
+        <li><a href="convert.html" class="active">Convert</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+    <!-- Top steps banner -->
+    <div class="steps-banner" role="navigation" aria-label="conversion steps">
+      <div class="steps-inner">
+        <div class="step"><span class="step-num">1</span><span class="step-label">Upload</span></div>
+        <div class="step-sep">→</div>
+        <div class="step"><span class="step-num">2</span><span class="step-label">Select Format</span></div>
+        <div class="step-sep">→</div>
+        <div class="step"><span class="step-num">3</span><span class="step-label">Convert</span></div>
+        <div class="step-sep">→</div>
+        <div class="step"><span class="step-num">4</span><span class="step-label">Download</span></div>
+      </div>
+    </div>
+
+  <!-- Page hero removed per user request -->
+
+  <main style="max-width:1200px;margin:16px auto;padding:12px">
+    <section style="max-width:1180px;margin:0 auto 10px auto;background:#fff;border:1px solid #e6edf3;border-radius:10px;padding:10px 14px">
+      <h1 style="font-size:20px;margin:0 0 4px 0;color:#0b1f4d">PDF to JPG Converter Online (Free)</h1>
+      <p style="margin:0;color:#475569;font-size:14px">Convert PDF pages to JPG instantly. You can also export PDF to PNG, WebP, AVIF and download all pages as ZIP.</p>
+      <p style="margin:6px 0 0 0;color:#64748b;font-size:13px">Popular searches: PDF to JPG, PDF to PNG converter, PDF to WebP converter, and PDF page to image online.</p>
+    </section>
+    <div class="tool-card">
+      <section class="three-col">
+        <div class="preview-card">
+          <div class="preview-panel">
+            <h3>Preview</h3>
+            <div class="pill">Original</div>
+            <div id="originalPreviewBox"><div class="original-empty">Page preview will appear here</div></div>
+            <div id="previewInfo" style="width:100%;padding:8px 6px;display:flex;align-items:center;justify-content:space-between"></div>
+            <div id="thumbnailStrip" style="display:flex;gap:8px;margin-top:8px"></div>
+          </div>
+        </div>
+
+        <div class="upload-card">
+          <div class="upload-panel" id="pdfDropArea">
+          <div class="upload-inner">
+            <div style="font-size:22px;margin-bottom:6px">Upload PDF</div>
+            <div style="color:#94a3b8;margin-bottom:10px">PDF, multi-page supported</div>
+            <button id="pdfChooseBtn" type="button" style="display:inline-block;padding:8px 12px;border-radius:6px;background:#2563eb;color:#fff;cursor:pointer;border:none;font-weight:800">Choose file</button>
+            <input id="pdfToImgInput" type="file" accept="application/pdf" style="position:absolute;left:-9999px">
+            <div id="pdfToImgStatus" style="margin-top:8px;color:#374151"></div>
+            <div id="pdfFileName" style="display:block"></div>
+          </div>
+          </div>
+        </div>
+
+        <aside class="control-panel">
+          <div class="panel-header">PDF → Image</div>
+          <label style="display:block;font-weight:700;margin-bottom:8px">Select Output Format</label>
+          <select id="pdfToImgFormat">
+            <option value="image/png" data-ext="png">PNG</option>
+            <option value="image/jpeg" data-ext="jpg">JPG</option>
+            <option value="image/jpeg" data-ext="jpeg">JPEG</option>
+            <option value="image/webp" data-ext="webp">WebP</option>
+            <option value="image/avif" data-ext="avif">AVIF</option>
+            <option value="image/gif" data-ext="gif">GIF</option>
+            <option value="image/bmp" data-ext="bmp">BMP</option>
+            <option value="image/tiff" data-ext="tiff">TIFF</option>
+            <option value="image/svg+xml" data-ext="svg">SVG</option>
+            <option value="image/x-icon" data-ext="ico">ICO</option>
+            <option value="image/heif" data-ext="heif">HEIF</option>
+          </select>
+          <div style="margin:8px 0;display:flex;align-items:center;gap:8px">
+            <input type="checkbox" id="extractAll" checked>
+            <label for="extractAll" style="margin:0">Extract all pages</label>
+          </div>
+          <div id="singlePageWrap">
+            <label style="display:block;font-weight:700;margin-bottom:6px">Page (if not all)</label>
+            <input id="singlePageNumber" placeholder="Page #" style="width:100%;padding:10px;border-radius:6px;border:1px solid #e6edf3;margin-bottom:10px">
+          </div>
+          <div style="display:flex;gap:10px">
+            <button id="pdfToImgConvert" class="btn btn-primary">Preview</button>
+            <button id="pdfToImgReset" class="btn btn-red">Reset</button>
+          </div>
+          <button id="showUploadBtn" class="btn btn-green" style="margin-top:8px">Change file</button>
+          <button id="pdfToImgDownload" class="btn btn-primary" style="margin-top:12px">Download</button>
+          <button id="downloadZipButton" class="btn btn-primary" style="margin-top:12px;background:linear-gradient(90deg,#4f46e5,#6366f1);">Download all</button>
+          <div id="pdfToImgBanner" style="display:none;margin-top:12px;padding:10px;border-radius:8px;background:#fffbeb;border:1px solid #fde68a;color:#92400e;font-weight:700;text-align:center"></div>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <!-- Early error handlers to catch parse/runtime issues and show them in the banner -->
+  <script>
+    window.addEventListener('error', function(ev){ try{ console.error('Early error', ev.error || ev.message || ev); var b=document.getElementById('pdfToImgBanner'); if(b){ b.style.display='block'; b.textContent = 'Error: ' + (ev.error && ev.error.message ? ev.error.message : ev.message || String(ev)); b.style.whiteSpace='pre-wrap'; } }catch(e){} });
+    window.addEventListener('unhandledrejection', function(ev){ try{ console.error('Early unhandled rejection', ev.reason); var b=document.getElementById('pdfToImgBanner'); if(b){ b.style.display='block'; b.textContent = 'Unhandled rejection: ' + (ev.reason && ev.reason.message ? ev.reason.message : String(ev.reason)); b.style.whiteSpace='pre-wrap'; } }catch(e){} });
+  </script>
+  <!-- Hidden SEO block: placed at end of page to avoid visual changes -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "GS DocSeva",
+        "url": "https://gsdocseva.com"
+      },
+      {
+        "@type": "WebPage",
+        "name": "PDF to JPG Converter Online",
+        "description": "Convert PDF pages to high-quality images (PNG, JPG, WebP, AVIF) directly in your browser. Private, fast, and mobile-friendly. Extract single pages or download all as a ZIP.",
+        "url": "https://gsdocseva.com/convert-pdf.html"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "GS DocSeva — PDF to JPG Converter",
+        "operatingSystem": "Any (Browser)",
+        "applicationCategory": "MultimediaApplication",
+        "description": "Client-side PDF to image converter. No files are uploaded to the server — conversion happens in the browser.",
+        "url": "https://gsdocseva.com/convert-pdf.html"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Non-visible SEO description (hidden to users to keep page clean) -->
+  <div style="display:none;visibility:hidden;" aria-hidden="true">
+    GS DocSeva PDF to Image converter — convert PDF pages to PNG, JPG, WebP, AVIF and other image formats directly in your browser. Supports multi-page PDFs, single-page extraction and ZIP downloads. No server upload; private and fast.
+  </div>
+
+  <!-- FAQ JSON-LD for rich search snippets (hidden, placed at page end) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I convert PDF to JPG online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open the PDF to JPG converter, click \"Choose file\", select your PDF, choose JPG as output format, click Preview, then Download single pages or Download all as ZIP."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are my files uploaded to your server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. All conversion runs in your browser; files are not uploaded to our servers, keeping your data private."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which image formats are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common browser-supported formats: PNG, JPG/JPEG, WebP, AVIF, GIF, BMP, TIFF, SVG, ICO, HEIF. Availability depends on your browser."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I convert PDF to PNG online?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Upload your PDF, choose PNG output, click Preview, then download a single page image or all pages as ZIP."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I convert PDF to WebP for smaller size?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Select WebP as the output format to reduce image size while keeping good visual quality for web use."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+  <script>
+  const $ = id => document.getElementById(id);
+  const statusEl = $('pdfToImgStatus');
+  const previewBoxEl = $('originalPreviewBox');
+  const thumbnailStripEl = $('thumbnailStrip');
+  const inputEl = $('pdfToImgInput');
+  const chooseBtn = $('pdfChooseBtn');
+  const showUploadBtn = $('showUploadBtn');
+  const fileNameEl = $('pdfFileName');
+  const convertBtn = $('pdfToImgConvert');
+  const downloadBtn = $('pdfToImgDownload');
+  const resetBtn = $('pdfToImgReset');
+  const downloadZipBtn = $('downloadZipButton');
+  const bannerEl = $('pdfToImgBanner');
+  const extractAllCb = () => document.getElementById('extractAll');
+  const singlePageInput = () => document.getElementById('singlePageNumber');
+  const singlePageWrap = () => document.getElementById('singlePageWrap');
+
+  // If the page is opened from the local filesystem, show an explicit instruction banner.
+  if(location && location.protocol === 'file:'){
+    if(bannerEl){
+      bannerEl.style.display = 'block';
+      bannerEl.textContent = 'This page must be served over HTTP. Run (in project folder):\npython -m http.server 8000\nor\nnpx http-server -p 8000 and open http://localhost:8000/convert-pdf.html';
+      bannerEl.style.whiteSpace = 'pre-wrap';
+    }
+  }
+
+  // Global error handlers to surface issues in the page banner for easier debugging
+  window.addEventListener('error', (ev)=>{
+    try{ console.error('Global error', ev.error || ev.message || ev); if(bannerEl){ bannerEl.style.display='block'; bannerEl.textContent = 'Error: ' + (ev.error && ev.error.message ? ev.error.message : ev.message || String(ev)); bannerEl.style.whiteSpace='pre-wrap'; } }catch(e){}
+  });
+  window.addEventListener('unhandledrejection', (ev)=>{
+    try{ console.error('Unhandled rejection', ev.reason); if(bannerEl){ bannerEl.style.display='block'; bannerEl.textContent = 'Unhandled rejection: ' + (ev.reason && ev.reason.message ? ev.reason.message : String(ev.reason)); bannerEl.style.whiteSpace='pre-wrap'; } }catch(e){}
+  });
+
+  let pagesCanvases = [];
+  let pagesBlobs = [];
+  let selectedIndex = 0;
+  let pagesUrls = [];
+
+  function setStatus(t){ if(statusEl) statusEl.textContent = t||'' }
+  function clearOutput(){ if(previewBoxEl) previewBoxEl.innerHTML='Page preview will appear here'; if(thumbnailStripEl) thumbnailStripEl.innerHTML=''; if(document.getElementById('previewInfo')) document.getElementById('previewInfo').innerHTML='';
+    // revoke any created object URLs
+    if(pagesUrls && pagesUrls.length){ pagesUrls.forEach(u=>{ try{ URL.revokeObjectURL(u); }catch(e){} }); pagesUrls = []; }
+    pagesCanvases = []; pagesBlobs = []; selectedIndex = 0; if(fileNameEl) fileNameEl.textContent=''; }
+
+  function updatePreviewForIndex(i){
+    selectedIndex = i;
+    if(!pagesUrls || !pagesUrls[i]) return;
+    previewBoxEl.innerHTML = '';
+      const img = document.createElement('img'); img.src = pagesUrls[i]; img.style.maxWidth='100%'; img.style.maxHeight='280px'; img.style.borderRadius='8px'; img.style.objectFit='contain';
+      const frame = document.createElement('div'); frame.className='preview-frame'; frame.appendChild(img); previewBoxEl.appendChild(frame);
+    // preview info
+    const formatSelect = document.getElementById('pdfToImgFormat');
+    const selectedOpt = formatSelect && formatSelect.selectedOptions && formatSelect.selectedOptions[0];
+    const fmt = selectedOpt ? selectedOpt.value : 'image/png';
+    const ext = (selectedOpt && selectedOpt.dataset && selectedOpt.dataset.ext) ? selectedOpt.dataset.ext : (fmt.includes('png') ? 'png' : (fmt.includes('webp') ? 'webp' : 'jpg'));
+    const fname = (inputEl.files && inputEl.files[0]) ? inputEl.files[0].name.replace(/\.pdf$/i,'') + '-page-' + (i+1) + '.' + ext : 'page-' + (i+1);
+    const info = document.getElementById('previewInfo');
+    if(info){ info.innerHTML=''; const left=document.createElement('div'); left.style.display='flex'; left.style.flexDirection='column';
+      const name=document.createElement('div'); name.style.fontWeight='700'; name.style.marginTop='8px';
+      name.textContent = fname;
+      const size=document.createElement('div'); size.style.color='#6b7280'; size.style.fontSize='13px'; const b = pagesBlobs[i]; if(b) size.textContent = (b.size/1024).toFixed(1) + ' KB'; left.appendChild(name); left.appendChild(size);
+      info.appendChild(left);
+    }
+    // add floating download button on preview panel
+      // no inline/floating download button here; use the Download button in the control panel
+    // update thumbnail selected style
+    Array.from(thumbnailStripEl.children).forEach((t,idx)=>{ if(idx===i){ t.classList.add('selected'); t.style.boxShadow='0 4px 18px rgba(99,102,241,0.28)'; } else { t.classList.remove('selected'); t.style.boxShadow='none'; } });
+  }
+
+  (function loadPdfJs(){
+    if(window.pdfjsLib) return;
+    const CDN = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.311/pdf.min.js';
+    const LOCAL = 'libs/pdf.min.js';
+    const LOCAL_WORKER = 'libs/pdf.worker.min.js';
+    function attachWorker(){ try{
+        if(pdfjsLib && pdfjsLib.GlobalWorkerOptions){
+          // Prefer local worker file when available (works offline / file://)
+          pdfjsLib.GlobalWorkerOptions.workerSrc = LOCAL_WORKER;
+        }
+      }catch(e){}
+    }
+    const s = document.createElement('script');
+    s.src = CDN;
+    s.onload = ()=>{ attachWorker(); };
+    s.onerror = ()=>{
+      // try local fallback for pdf.min.js
+      const s2 = document.createElement('script');
+      s2.src = LOCAL;
+      s2.onload = ()=>{ attachWorker(); };
+      s2.onerror = ()=>{ if(bannerEl){ bannerEl.style.display='block'; bannerEl.textContent='PDF engine failed to load from CDN and local copy not found. Ensure libs/pdf.min.js and libs/pdf.worker.min.js are present or use network access.'; bannerEl.style.whiteSpace='pre-wrap'; } };
+      document.head.appendChild(s2);
+    };
+    document.head.appendChild(s);
+  })();
+
+  // Toggle visibility of the single-page input when extractAll checkbox changes
+  function updateSinglePageVisibility(){
+    const wrap = singlePageWrap();
+    const cb = extractAllCb();
+    if(!wrap || !cb) return;
+    wrap.style.display = cb.checked ? 'none' : 'block';
+  }
+  // initial state
+  try{ updateSinglePageVisibility(); }catch(e){}
+  // listen for changes
+  try{ extractAllCb() && extractAllCb().addEventListener('change', updateSinglePageVisibility); }catch(e){}
+
+  async function renderPdf(file){
+    clearOutput(); setStatus('Loading PDF...');
+    if(!window.pdfjsLib){
+      if(bannerEl){ bannerEl.style.display='block'; bannerEl.textContent='PDF engine not available yet. Please wait a moment or check network.'; bannerEl.style.whiteSpace='pre-wrap'; }
+      setStatus('PDF engine not loaded — try again in a moment.');
+      return;
+    }
+    try{
+      const ab = await file.arrayBuffer();
+      const loadingTask = pdfjsLib.getDocument({data:ab, disableWorker:true});
+      const pdf = await loadingTask.promise;
+      const total = pdf.numPages; const formatSelect = document.getElementById('pdfToImgFormat'); const selectedOpt = formatSelect && formatSelect.selectedOptions && formatSelect.selectedOptions[0]; const mime = selectedOpt ? selectedOpt.value : 'image/png'; const scale=1; const makeZip = total>1; const zip = makeZip?new JSZip():null;
+      setStatus('Rendering ' + total + ' page(s)...');
+      for(let p=1;p<=total;p++){
+        setStatus('Rendering page ' + p + '/' + total + '...');
+        const page = await pdf.getPage(p);
+        const vp = page.getViewport({scale});
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(vp.width);
+        canvas.height = Math.round(vp.height);
+        const ctx = canvas.getContext('2d');
+        await page.render({canvasContext:ctx, viewport:vp}).promise;
+        pagesCanvases.push(canvas);
+
+        // Try to create a blob with the requested mime; if browser doesn't support it, fall back to PNG
+        let blob = await new Promise(r=>canvas.toBlob(r,mime,0.92));
+        let usedMime = mime;
+        if(!blob){
+          // Fallback: attempt PNG
+          usedMime = 'image/png';
+          blob = await new Promise(r=>canvas.toBlob(r,usedMime));
+          if(blob && bannerEl){ bannerEl.style.display='block'; bannerEl.textContent = 'Selected output format not supported by this browser; using PNG for download instead.'; bannerEl.style.whiteSpace='pre-wrap'; setTimeout(()=>{ try{ bannerEl.style.display='none'; }catch(e){} },4500); }
+        }
+        // Second fallback: try JPEG
+        if(!blob){ usedMime = 'image/jpeg'; blob = await new Promise(r=>canvas.toBlob(r,usedMime,0.92)); }
+        if(!blob){ if(bannerEl){ bannerEl.style.display='block'; bannerEl.textContent = 'Unable to create image for page ' + p + '. Try a different output format or use a modern browser.'; bannerEl.style.whiteSpace='pre-wrap'; } continue; }
+
+        const url = URL.createObjectURL(blob);
+        pagesUrls.push(url);
+        pagesBlobs.push(blob);
+
+        const thumb = document.createElement('img');
+        thumb.src = url;
+        thumb.style.height = '72px';
+        thumb.style.objectFit = 'contain';
+        thumb.style.cursor = 'pointer';
+        thumb.title = 'Page ' + p;
+        thumb.dataset.index = p-1;
+        thumb.addEventListener('click', ()=>{ updatePreviewForIndex(p-1); });
+        thumbnailStripEl.appendChild(thumb);
+
+        if(!makeZip && p===1){
+           previewBoxEl.innerHTML=''; const im=document.createElement('img'); im.src=url; im.style.maxWidth='100%'; const frame=document.createElement('div'); frame.className='preview-frame'; frame.appendChild(im); previewBoxEl.appendChild(frame);
+        }
+
+        page.cleanup && page.cleanup();
+      }
+
+      // After rendering, show first page preview and enable downloads
+      if(pagesUrls.length>0){ updatePreviewForIndex(0); try{ showPreviewPanel(); if(window.innerWidth && window.innerWidth <= 900){ try{ thumbnailStripEl.style.display = 'flex'; }catch(e){} } }catch(e){} }
+      if(makeZip){ setStatus('Render complete. Use Download or Download all  to save.'); } else { setStatus('Render complete. Use Download to save.'); }
+      try{ if(window.innerWidth && window.innerWidth <= 900){ const up = document.querySelector('.upload-panel'); if(up){ up.style.display='none'; } } }catch(e){}
+    }catch(e){ console.error(e); setStatus('Error: ' + (e && e.message?e.message:e)); }
+  }
+
+  inputEl.addEventListener('click', ()=>{ console.log('pdf input clicked'); setStatus('Opening file picker...'); });
+  inputEl.addEventListener('change', ()=>{ console.log('pdf input change event', inputEl.files && inputEl.files[0]); if(!inputEl.files || !inputEl.files[0]) { setStatus('No file chosen'); return; } if(fileNameEl) fileNameEl.textContent = inputEl.files[0].name; setStatus('File selected: ' + inputEl.files[0].name); renderPdf(inputEl.files[0]).catch(e=>{ console.error(e); setStatus('Error: '+(e && e.message ? e.message : e)); }); });
+  convertBtn.addEventListener('click', ()=>{ if(!inputEl.files || !inputEl.files[0]) { setStatus('Please choose a PDF file.'); return; } renderPdf(inputEl.files[0]).catch(e=>{ console.error(e); setStatus('Error: '+(e && e.message ? e.message : e)); }); });
+  downloadBtn.addEventListener('click', async ()=>{
+    if(!pagesBlobs || pagesBlobs.length===0){ setStatus('No rendered pages — preview first.'); return; }
+    const formatSelect = document.getElementById('pdfToImgFormat'); const selectedOpt = formatSelect && formatSelect.selectedOptions && formatSelect.selectedOptions[0];
+    const mime = selectedOpt ? selectedOpt.value : 'image/png';
+    const extractAll = extractAllCb() && extractAllCb().checked;
+    const pageStr = (singlePageInput && singlePageInput().value)? parseInt(singlePageInput().value,10) : null;
+    const ext = (selectedOpt && selectedOpt.dataset && selectedOpt.dataset.ext) ? selectedOpt.dataset.ext : (mime.includes('png')?'png':mime.includes('webp')?'webp':'jpg');
+    if(!extractAll && pageStr && pagesBlobs[pageStr-1]){
+      saveAs(pagesBlobs[pageStr-1], inputEl.files[0].name.replace(/\.pdf$/i,'')+`-page-${pageStr}.${ext}`);
+      return;
+    }
+    // otherwise download selected page if only one, or zip all
+    if(pagesBlobs.length===1){ saveAs(pagesBlobs[0], inputEl.files[0].name.replace(/\.pdf$/i,'')+`-page-1.${ext}`); }
+    else {
+      const z = new JSZip();
+      for(let i=0;i<pagesBlobs.length;i++){
+        z.file(`${inputEl.files[0].name.replace(/\.pdf$/i,'')}-page-${i+1}.${ext}`, pagesBlobs[i]);
+      }
+      const content = await z.generateAsync({type:'blob'});
+      saveAs(content, `${inputEl.files[0].name.replace(/\.pdf$/i,'')}-pages.zip`);
+    }
+  });
+  downloadZipBtn && downloadZipBtn.addEventListener('click', async ()=>{
+    if(!pagesBlobs || pagesBlobs.length===0){ setStatus('No rendered pages — preview first.'); return; }
+    const formatSelect2 = document.getElementById('pdfToImgFormat'); const selectedOpt2 = formatSelect2 && formatSelect2.selectedOptions && formatSelect2.selectedOptions[0];
+    const mime2 = selectedOpt2 ? selectedOpt2.value : 'image/png';
+    const ext2 = (selectedOpt2 && selectedOpt2.dataset && selectedOpt2.dataset.ext) ? selectedOpt2.dataset.ext : (mime2.includes('png')?'png':mime2.includes('webp')?'webp':'jpg');
+    const z = new JSZip();
+    for(let i=0;i<pagesBlobs.length;i++){
+      z.file(`${inputEl.files[0].name.replace(/\.pdf$/i,'')}-page-${i+1}.${ext2}`, pagesBlobs[i]);
+    }
+    const content = await z.generateAsync({type:'blob'});
+    saveAs(content, `${inputEl.files[0].name.replace(/\.pdf$/i,'')}-pages.zip`);
+  });
+  resetBtn.addEventListener('click', ()=>{ inputEl.value=''; clearOutput(); setStatus(''); try{ if(window.innerWidth && window.innerWidth <= 900){ hidePreviewPanel(); showUploadPanel(); try{ thumbnailStripEl.style.display='none'; }catch(e){} } }catch(e){} });
+  // drag & drop
+  const dropArea = $('pdfDropArea');
+  if(dropArea){
+    ['dragenter','dragover'].forEach(ev=>dropArea.addEventListener(ev,e=>{ e.preventDefault(); dropArea.style.background='#fbfbfe'; }));
+    ['dragleave'].forEach(ev=>dropArea.addEventListener(ev,e=>{ e.preventDefault(); dropArea.style.background=''; }));
+    dropArea.addEventListener('drop', e=>{
+      e.preventDefault(); dropArea.style.background='';
+      if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]){
+        const f = e.dataTransfer.files[0];
+        if(fileNameEl) fileNameEl.textContent = f.name;
+        inputEl.value = '';
+        renderPdf(f).catch(err=>console.error(err));
+      }
+    });
+    // prevent duplicate picker opens by debouncing repeated clicks
+    let lastPickerOpen = 0;
+    dropArea.addEventListener('click', (ev)=>{ console.log('dropArea clicked', ev); const now = Date.now(); if(now - lastPickerOpen < 800) return; lastPickerOpen = now; setStatus('Opening file picker...'); try{ inputEl.value = ''; }catch(e){} inputEl.click(); });
+  }
+
+  // Use the choose button to clear any previous selection before opening picker
+  try{
+    chooseBtn && chooseBtn.addEventListener('click', (ev)=>{ ev.preventDefault(); const now = Date.now(); if(now - lastPickerOpen < 800) return; lastPickerOpen = now; try{ inputEl.value=''; }catch(e){} setStatus('Opening file picker...'); inputEl.click(); });
+  }catch(e){}
+
+  // show/hide upload panel helpers and Change-file button
+  function showUploadPanel(){ try{ const up = document.querySelector('.upload-panel'); if(up){ up.style.display='flex'; up.scrollIntoView({behavior:'smooth',block:'center'}); } }catch(e){} }
+  function hideUploadPanel(){ try{ const up = document.querySelector('.upload-panel'); if(up){ up.style.display='none'; } }catch(e){} }
+  // show/hide preview panel helpers
+  function showPreviewPanel(){ try{ const p = document.querySelector('.preview-card'); if(p){ p.style.display='flex'; p.scrollIntoView({behavior:'smooth',block:'center'}); } }catch(e){} }
+  function hidePreviewPanel(){ try{ const p = document.querySelector('.preview-card'); if(p){ p.style.display='none'; } }catch(e){} }
+  try{ showUploadBtn && showUploadBtn.addEventListener('click', (ev)=>{ ev.preventDefault(); showUploadPanel(); }); }catch(e){}
+
+  // When the user enters a page number in the "Page (if not all)" input,
+  // show that page in the preview immediately (if it's rendered).
+  (function bindSinglePagePreview(){
+    const inp = singlePageInput();
+    if(!inp) return;
+    function showFromInput(){
+      const v = parseInt(inp.value, 10);
+      if(isNaN(v)) return;
+      if(!pagesUrls || pagesUrls.length===0){ setStatus('No pages rendered yet. Preview first.'); return; }
+      if(v < 1 || v > pagesUrls.length){ setStatus('Page out of range'); return; }
+      // show page (1-based to 0-based index)
+      updatePreviewForIndex(v-1);
+      setStatus('Showing page ' + v);
+    }
+    inp.addEventListener('input', ()=>{ showFromInput(); });
+    inp.addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ e.preventDefault(); showFromInput(); } });
+  })();
+
+  // On initial load, make the upload panel prominent and gently highlight the Choose button.
+  try{
+    window.addEventListener('DOMContentLoaded', ()=>{
+      try{
+        // Ensure upload panel visible and scrolled into view; hide preview on small screens
+        showUploadPanel();
+        try{ if(window.innerWidth && window.innerWidth <= 900){ hidePreviewPanel(); } }catch(e){}
+        const btn = document.getElementById('pdfChooseBtn') || chooseBtn;
+        if(btn){
+          btn.classList.add('pulse');
+          try{ btn.focus({preventScroll:true}); }catch(e){ try{ btn.focus(); }catch(e){} }
+          btn.scrollIntoView({behavior:'smooth',block:'center'});
+          setTimeout(()=>{ try{ btn.classList.remove('pulse'); }catch(e){} },2500);
+        }
+      }catch(e){ console.error('Initial upload-panel show failed', e); }
+    });
+  }catch(e){}
+  </script>
+</body>
+</html>
+
+
+

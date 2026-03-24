@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Keep internal diagnostic page out of search results
+Disallow: /test-server-check.html
+
+Sitemap: https://gsdocseva.com/sitemap.xml
