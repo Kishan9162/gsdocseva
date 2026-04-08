@@ -1,0 +1,2612 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Favicon (root icons take priority) -->
+  <link rel="icon" href="favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="msapplication-TileImage" content="favicons/favicon-32.png">
+  <!-- Backwards-compatible image reference -->
+  <link rel="icon" href="images/gs-logo.png" sizes="any">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO Meta Tags -->
+<title>GS DocSeva Signature Scan Tool | Signature Scanner Online Free</title>
+<meta name="description" content="GS DocSeva signature scan tool to clean signature background, remove grey shadows, crop scanned signatures, and create white background signature images for exam forms, applications, and document uploads.">
+<meta name="keywords" content="gsdocseva signature scan, gsdocseva signature scanner, signature scanner online, signature cleaner online, white background signature maker, clean signature background, remove signature shadow, signature background remover, exam form signature, document signature cleaner, online signature maker, scanned signature cleaner, signature on white background, signature crop tool, signature for online form, clean scanned signature, signature image cleaner">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://gsdocseva.com/signature.html">
+<meta name="author" content="GS DocSeva">
+<meta name="application-name" content="GS DocSeva Signature Scanner">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gsdocseva.com/signature.html">
+<meta property="og:title" content="GS DocSeva Signature Scan Tool | Clean White Background Signatures">
+<meta property="og:description" content="Open the GS DocSeva signature scan tool to clean scanned signatures, remove grey background, crop the signature area, and download a form-ready white background signature instantly.">
+<meta property="og:image" content="https://gsdocseva.com/images/gs-logo-horizontal.png">
+<meta property="og:image:alt" content="GS DocSeva signature scanner online tool">
+<meta property="og:site_name" content="GS DocSeva">
+<meta property="og:locale" content="en_US">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:title" content="GS DocSeva Signature Scan Tool | Clean Signature Background">
+<meta property="twitter:description" content="Use the GS DocSeva signature scan tool to remove signature shadows, crop the scanned area, and create a clean white background signature online for forms and applications.">
+<meta property="twitter:image" content="https://gsdocseva.com/images/gs-logo-horizontal.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "GS DocSeva Signature Scan Tool",
+  "url": "https://gsdocseva.com/signature.html",
+  "description": "GS DocSeva signature scan tool for online forms, applications, and document uploads.",
+  "primaryImageOfPage": "https://gsdocseva.com/images/gs-logo-horizontal.png",
+  "about": [
+    "gsdocseva signature scan",
+    "gsdocseva signature scanner",
+    "signature scanner online",
+    "white background signature maker",
+    "signature background remover"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "GS DocSeva Signature Scanner",
+  "url": "https://gsdocseva.com/signature.html",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript and a modern browser",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Browser-based GS DocSeva signature scan tool to clean scanned signatures, remove grey background, crop signatures, and create white background signatures for forms and documents.",
+  "featureList": [
+    "Signature background cleaning",
+    "White background signature maker",
+    "Crop scanned signature",
+    "Rotate signature",
+    "Browser-based private processing",
+    "Resize handoff for exact KB forms"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does searching GS DocSeva signature scan show this page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "This is the dedicated GS DocSeva signature scan tool page for cleaning scanned signatures, removing grey background, cropping the signature area, and downloading a white background signature online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I make my scanned signature background white?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Upload your scanned signature, adjust ink strength if needed, and download the cleaned result. The tool removes grey background and creates a clean white background signature in your browser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this signature scanner private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Signature processing happens in your browser on your device, so your file is not uploaded to a remote server during normal use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I crop the scanned signature before downloading?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use the crop tool to select only the signature area before downloading the cleaned result."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="style.min.css">
+<style>
+  * {
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f9fafb;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  .signature-container { max-width: 1320px; margin: 18px auto 6px; padding: 0 12px; }
+  .signature-hero {
+    max-width: 1160px;
+    margin: 2px auto 14px;
+    padding: 0 10px;
+    text-align: center;
+  }
+  .signature-hero-box {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at top right, rgba(96, 165, 250, 0.20), transparent 26%),
+      radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.12), transparent 24%),
+      linear-gradient(135deg, rgba(255,255,255,0.98) 0%, rgba(240,247,255,0.98) 52%, rgba(236,253,245,0.96) 100%);
+    border: 1px solid rgba(191, 219, 254, 0.95);
+    border-radius: 30px;
+    padding: 24px 26px 22px;
+    box-shadow: 0 24px 60px rgba(37, 99, 235, 0.12);
+  }
+  .signature-hero-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.34), transparent 55%);
+    pointer-events: none;
+  }
+  .signature-hero-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.95);
+    border: 1px solid rgba(191, 219, 254, 0.98);
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 12px 28px rgba(59, 130, 246, 0.12);
+    position: relative;
+    z-index: 1;
+  }
+  .signature-hero-title {
+    margin: 14px 0 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+  }
+  .signature-hero-iconset {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .signature-hero-heading {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.04;
+    letter-spacing: -1.1px;
+    color: #0f172a;
+    text-shadow: 0 1px 0 rgba(255,255,255,0.4);
+  }
+  .signature-hero-copy {
+    margin: 0 auto;
+    max-width: 720px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #52627b;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+  }
+  .signature-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+    position: relative;
+    z-index: 1;
+  }
+  .signature-hero-tags span {
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.94);
+    border: 1px solid rgba(219, 234, 254, 0.95);
+    color: #46607f;
+    font-size: 11px;
+    font-weight: 700;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+  }
+  .signature-page-divider {
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 14px;
+    border-top: 1px solid rgba(191, 219, 254, 0.95);
+    background: linear-gradient(180deg, rgba(255,255,255,0.96) 0%, rgba(248,250,252,0) 100%);
+  }
+  .signature-section {
+    display: grid;
+    grid-template-columns: minmax(390px, 1.15fr) minmax(250px, 310px) minmax(300px, 350px);
+    gap: 16px;
+    align-items: start;
+  }
+  .signature-section:not(.has-uploaded) {
+    grid-template-columns: minmax(320px, 560px);
+    justify-content: center;
+  }
+  .signature-section:not(.has-uploaded) > div:nth-child(1),
+  .signature-section:not(.has-uploaded) > div:nth-child(3) {
+    display: none;
+  }
+  .signature-section.has-uploaded > div:nth-child(1),
+  .signature-section.has-uploaded > div:nth-child(3) {
+    display: block;
+  }
+  .signature-section.has-uploaded ~ .signature-hero,
+  body.tool-uploaded-signature .signature-hero {
+    max-width: 1040px;
+    margin: 0 auto 10px;
+  }
+  .signature-section.has-uploaded ~ .signature-hero .signature-hero-box,
+  body.tool-uploaded-signature .signature-hero .signature-hero-box {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+  }
+  .signature-section.has-uploaded ~ .signature-hero .signature-hero-chip,
+  .signature-section.has-uploaded ~ .signature-hero .signature-hero-tags,
+  body.tool-uploaded-signature .signature-hero .signature-hero-chip,
+  body.tool-uploaded-signature .signature-hero .signature-hero-tags {
+    display: none;
+  }
+  .signature-section.has-uploaded ~ .signature-hero .signature-hero-heading,
+  body.tool-uploaded-signature .signature-hero .signature-hero-heading {
+    font-size: clamp(22px, 3vw, 30px);
+  }
+  .signature-section.has-uploaded ~ .signature-hero .signature-hero-copy,
+  body.tool-uploaded-signature .signature-hero .signature-hero-copy {
+    font-size: 13px;
+    max-width: 700px;
+  }
+  .signature-section h2 { margin: 0 0 10px 0; font-size: 16px; font-weight: 700; color: #1f2937; letter-spacing: -0.3px; }
+  .signature-section h3 { margin: 0 0 12px 0; font-size: 13px; font-weight: 600; color: #1f2937; text-align: center; }
+  .upload-area {
+    border: 3px dashed #cbd5e1;
+    padding: 22px 16px;
+    text-align: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  .signature-section:not(.has-uploaded) .upload-area {
+    width: min(92vw, 680px);
+    margin: 0 auto;
+    padding: 52px 24px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 3px dashed #6d83f2;
+    border-radius: 28px;
+    background: linear-gradient(180deg, #ffffff 0%, #f7f9ff 100%);
+    box-shadow: 0 20px 48px rgba(79, 70, 229, 0.08);
+  }
+  .signature-section:not(.has-uploaded) .upload-area svg {
+    width: 68px;
+    height: 68px;
+    filter: drop-shadow(0 10px 24px rgba(109, 131, 242, 0.18));
+  }
+  .signature-section:not(.has-uploaded) .upload-area p {
+    margin: 18px 0 10px 0;
+    font-size: 28px;
+    font-weight: 800;
+    color: #1e293b;
+    letter-spacing: -0.4px;
+  }
+  .signature-section:not(.has-uploaded) .upload-area small {
+    font-size: 15px;
+    color: #64748b;
+    margin-bottom: 18px;
+  }
+  .signature-section:not(.has-uploaded) .upload-area .btn-choose {
+    margin-top: 2px;
+    padding: 14px 38px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #6d83f2 0%, #5a67d8 100%);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 16px 30px rgba(90, 103, 216, 0.22);
+  }
+  .signature-section:not(.has-uploaded) .upload-area .btn-choose:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 18px 34px rgba(90, 103, 216, 0.28);
+  }
+  .upload-area:hover {
+    border-color: #667eea;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  /* Keep inputs available for programmatic .click() (Edge requires not display:none) */
+  .upload-area input,
+  input.hidden-offscreen,
+  input[type="file"]:not(.visible-native) {
+    /* place off-screen instead of display:none so mobile/Edge allow programmatic .click() */
+    position: absolute !important;
+    left: -9999px !important;
+    top: auto !important;
+    width: 1px !important;
+    height: 1px !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  .upload-area.dragover { border-color: #667eea; background: linear-gradient(135deg, #e0e7ff 0%, #dde5ff 100%); }
+
+  .controls-section {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+  }
+  .preview-panel {
+    background: white;
+    padding: 14px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+  }
+  .action-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .action-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 12px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.05);
+  }
+  .action-card.compact {
+    padding: 10px;
+  }
+  .helper-btn {
+    width: 100%;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 14px;
+  }
+  .sample-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+    color: #15803d;
+    border: 2px solid #86efac;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+    transition: all 0.2s ease;
+  }
+  .sample-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(34, 197, 94, 0.16);
+  }
+  .download-select {
+    min-width: 108px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    padding: 9px 12px;
+    font-weight: 700;
+    color: #334155;
+  }
+  .controls { margin: 10px 0 0; display: flex; flex-direction: column; gap: 8px; }
+  .btn {
+    background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.2);
+    transition: all 0.3s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4); }
+  .btn.whatsapp { background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35); }
+  .btn.reset { background: linear-gradient(135deg, #64748b 0%, #475569 100%); box-shadow: 0 4px 12px rgba(100, 116, 139, 0.3); }
+  .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+  .preview { max-width: 100%; max-height: 280px; object-fit: contain; border-radius: 6px; display: none; position: relative; z-index: 2; }
+  /* Preview label pill */
+  .preview-label {
+    display: inline-block;
+    background: #eef2ff;
+    color: #1f2937;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  .preview-box {
+    background: #f8fafc;
+    border-radius: 14px;
+    padding: 10px;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #cbd5e1;
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .preview-box.cleaned { background: #f0fdf4; border-color: #86efac; }
+  .preview-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .signature-section:not(.has-uploaded) .preview-toggle,
+  .signature-section:not(.has-uploaded) #signaturePreviewMeta,
+  .signature-section:not(.has-uploaded) #sigFileListContainer,
+  .signature-section:not(.has-uploaded) #changeUploadContainer {
+    display: none !important;
+  }
+  .preview-meta {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .preview-toggle {
+    display: inline-flex;
+    gap: 6px;
+    background: #eef2ff;
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid #c7d2fe;
+  }
+  .preview-toggle button {
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .preview-toggle button.active {
+    background: #4f46e5;
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(79, 70, 229, 0.22);
+  }
+  .upload-compact-note {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 10px;
+  }
+  .upload-caption {
+    font-size: 11px;
+    color: #64748b;
+    line-height: 1.5;
+  }
+  .selected-list-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  }
+  .selected-title {
+    font-size: 11px;
+    color: #475569;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .privacy-card {
+    background: linear-gradient(135deg, #eff6ff 0%, #f8fbff 100%);
+    border-left: 4px solid #3b82f6;
+  }
+  .privacy-card strong {
+    color: #1e40af;
+  }
+  .file-info {
+    font-size: 13px;
+    color: #0f172a;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  body.crop-focus-active::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.58);
+    backdrop-filter: blur(2px);
+    z-index: 50;
+  }
+  .crop-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 60;
+  }
+  .crop-modal.active {
+    display: flex;
+  }
+  .crop-modal-card {
+    width: min(96vw, 1180px);
+    max-height: 90vh;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(15, 23, 42, 0.3);
+    border: 1px solid #c7d2fe;
+    display: flex;
+    flex-direction: column;
+  }
+  .crop-modal-head {
+    padding: 18px 22px;
+    border-bottom: 1px solid #e5e7eb;
+    background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 100%);
+  }
+  .crop-modal-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+  }
+  .crop-modal-subtitle {
+    font-size: 13px;
+    color: #475569;
+    margin: 0;
+  }
+  .crop-workspace {
+    position: relative;
+    min-height: 320px;
+    max-height: calc(90vh - 170px);
+    padding: 22px;
+    background:
+      linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    overflow: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .crop-image-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 18px;
+    padding: 14px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+    border: 1px solid #dbeafe;
+  }
+  .crop-workspace img {
+    display: block;
+    max-width: min(88vw, 1000px);
+    max-height: calc(90vh - 260px);
+    border-radius: 12px;
+  }
+  .crop-action-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 22px 20px;
+    border-top: 1px solid #e5e7eb;
+    background: #fff;
+  }
+  .crop-action-info {
+    font-size: 13px;
+    color: #475569;
+  }
+  .crop-action-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .crop-action-btn {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #334155;
+    border-radius: 10px;
+    padding: 11px 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .crop-action-btn:hover {
+    border-color: #94a3b8;
+    background: #f8fafc;
+  }
+  .crop-action-btn.primary {
+    background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
+  }
+  .crop-action-btn.primary:hover {
+    background: linear-gradient(135deg, #4338ca 0%, #3730a3 100%);
+  }
+  .crop-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    border-radius: 8px;
+  }
+  .crop-overlay.active {
+    pointer-events: auto;
+    cursor: crosshair;
+    background: rgba(15, 23, 42, 0.18);
+  }
+  .crop-selection {
+    position: absolute;
+    border: 2px solid #2563eb;
+    background: rgba(37, 99, 235, 0.12);
+    box-shadow: 0 0 0 9999px rgba(15, 23, 42, 0.18);
+    display: none;
+  }
+  .crop-hint {
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    background: rgba(15, 23, 42, 0.8);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    display: none;
+    pointer-events: none;
+  }
+
+  .slider-row {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+    padding: 14px;
+    border-radius: 16px;
+    background: linear-gradient(180deg, #faf7ff 0%, #f8fafc 100%);
+    border: 1px solid #eadcff;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.7);
+  }
+  .slider-header { display: flex; justify-content: space-between; align-items: center; }
+  .slider {
+    width: 100%;
+    height: 10px;
+    border-radius: 999px;
+    outline: none;
+    appearance: none;
+    background: linear-gradient(90deg, #9b5de5 0%, #9b5de5 var(--slider-fill, 62%), #e5e7eb var(--slider-fill, 62%), #e5e7eb 100%);
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.08);
+  }
+  .slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f6edff 28%, #9b5de5 30%, #7c3aed 100%);
+    border: 2px solid #ffffff;
+    box-shadow: 0 8px 18px rgba(124, 58, 237, 0.28);
+    cursor: pointer;
+  }
+  .slider::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #8b5cf6;
+    border: 2px solid #ffffff;
+    box-shadow: 0 8px 18px rgba(124, 58, 237, 0.28);
+    cursor: pointer;
+  }
+  .slider-label { font-weight: 700; color: #334155; font-size: 13px; }
+  .slider-value {
+    font-weight: 800;
+    color: #6d28d9;
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(109, 40, 217, 0.08);
+    border: 1px solid rgba(109, 40, 217, 0.14);
+  }
+  .slider-note {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 600;
+  }
+  .chip-group { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .chip {
+    border: 2px solid #e8ddff;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #faf7ff 100%);
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 12px;
+    color: #6b7280;
+    transition: all 0.2s ease;
+    flex: 1;
+    text-align: center;
+  }
+  .chip:hover { border-color: #8b5cf6; color: #6d28d9; background: #f5f3ff; transform: translateY(-1px); box-shadow: 0 8px 18px rgba(139, 92, 246, 0.15); }
+  .rotate-row { margin: 10px 0 8px; }
+  .rotate-actions { display: flex; gap: 8px; margin-top: 8px; }
+  .rotate-btn {
+    flex: 1;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #334155;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .rotate-btn:hover { border-color: #6366f1; color: #4338ca; background: #eef2ff; }
+
+  .result-msg { margin-top: 8px; padding: 12px 14px; border-radius: 10px; background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; display: flex; gap: 10px; align-items: center; }
+  .result-msg.error { background: #ffebee; color: #c62828; border-left-color: #f44336; }
+  .result-msg.warning { background: #fff8e1; color: #e65100; border-left-color: #ff9800; }
+  .spinner { width: 16px; height: 16px; border: 3px solid rgba(0,0,0,0.1); border-top-color: #4caf50; border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #signatureOutput {
+    margin-top: 0;
+  }
+  #signatureOutput:empty {
+    display: none;
+  }
+  .signature-bottom-info {
+    display: none;
+  }
+  .tool-hidden-while-working {
+    transition: opacity 0.2s ease, max-height 0.25s ease, margin 0.25s ease, padding 0.25s ease;
+  }
+  .signature-section.has-uploaded ~ .tool-hidden-while-working {
+    display: none;
+  }
+
+  nav {
+    padding: 6px 12px;
+    background: rgba(255,255,255,0.94);
+    border-bottom: 1px solid #dbeafe;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+    position: relative;
+    z-index: 20;
+  }
+  .nav-container {
+    max-width: 1200px !important;
+    min-height: 76px !important;
+    padding: 8px 16px !important;
+    gap: 14px !important;
+  }
+  .nav-logo {
+    height: 72px !important;
+    max-width: 240px !important;
+  }
+  @media (max-width: 880px) {
+    .nav-container {
+      min-height: 68px !important;
+      padding: 8px 12px !important;
+    }
+    .nav-logo {
+      height: 56px !important;
+      max-width: 190px !important;
+    }
+  }
+
+  @media(max-width: 640px) {
+    .slider-row { grid-template-columns: 1fr; }
+    .slider-value { text-align: left; }
+    .signature-container {
+      margin-top: 12px;
+      padding: 0 8px;
+    }
+    .signature-page-divider {
+      height: 10px;
+    }
+    .signature-hero {
+      margin-bottom: 10px;
+    }
+    .signature-hero-box {
+      padding: 16px 14px 14px;
+      border-radius: 22px;
+    }
+    .signature-hero-chip {
+      font-size: 11px;
+      padding: 7px 12px;
+    }
+    .signature-hero-title {
+      gap: 8px;
+      margin: 10px 0 6px;
+    }
+    .signature-hero-heading {
+      font-size: 24px;
+      line-height: 1.08;
+    }
+    .signature-hero-copy {
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .signature-hero-tags {
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .signature-hero-tags span {
+      font-size: 10px;
+      padding: 7px 10px;
+    }
+    .action-card,
+    .preview-panel,
+    .controls-section {
+      border-radius: 14px;
+    }
+    .preview-topbar {
+      gap: 8px;
+    }
+    .preview-toggle {
+      width: 100%;
+      justify-content: space-between;
+    }
+    .preview-toggle button {
+      flex: 1;
+      padding: 9px 10px;
+      font-size: 12px;
+    }
+    .preview-meta {
+      font-size: 11px;
+    }
+    .preview {
+      max-height: 200px;
+    }
+    .preview-box {
+      min-height: 190px;
+      border-radius: 12px;
+    }
+    .upload-area {
+      border-radius: 20px;
+      padding: 18px 12px;
+    }
+    .upload-area p {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+    .upload-area small,
+    .upload-compact-note {
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .download-select {
+      width: 100%;
+      min-width: 0;
+    }
+    #signatureGeneratedMeta {
+      padding: 9px 10px !important;
+    }
+    #signatureGeneratedMetaText {
+      font-size: 11px !important;
+    }
+    .slider-row {
+      padding: 12px;
+      border-radius: 14px;
+    }
+    .chip-group {
+      gap: 8px;
+    }
+    .chip {
+      min-height: 42px;
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+    .rotate-actions {
+      gap: 8px;
+    }
+    .rotate-btn,
+    .btn,
+    .crop-action-btn {
+      min-height: 46px;
+      font-size: 14px;
+    }
+    .controls {
+      gap: 10px;
+    }
+    #sigFileList label {
+      grid-template-columns: 20px minmax(0,1fr) !important;
+      gap: 8px !important;
+    }
+    #sigFileList label span:last-child {
+      grid-column: 2;
+      justify-self: start;
+      white-space: normal !important;
+    }
+  }
+
+  /* Responsive collapse for small screens */
+  @media (max-width: 900px) {
+    .signature-section { grid-template-columns: 1fr !important; gap: 12px; }
+    .preview { max-height: 230px; }
+    .preview-box { min-height: 210px; padding: 8px; }
+    .upload-area { padding: 16px; }
+    .controls-section { padding: 12px; }
+    .preview-topbar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    /* hide cleaned-preview on small screens (keep only single preview) */
+    .cleaned-preview-desktop { display: none !important; }
+    .signature-section:not(.has-uploaded) .upload-area {
+      width: 100%;
+      min-height: 300px;
+      padding: 34px 18px;
+      border-radius: 22px;
+    }
+    .signature-section:not(.has-uploaded) .upload-area p {
+      font-size: 22px;
+    }
+    .signature-section:not(.has-uploaded) .upload-area small {
+      font-size: 14px;
+    }
+    .crop-modal {
+      padding: 10px;
+    }
+    .crop-modal-card {
+      width: 100%;
+      max-height: calc(100vh - 20px);
+      border-radius: 16px;
+    }
+    .crop-modal-head,
+    .crop-action-bar {
+      padding-left: 14px;
+      padding-right: 14px;
+    }
+    .crop-workspace {
+      padding: 12px;
+      min-height: 260px;
+      max-height: calc(100vh - 230px);
+    }
+    .crop-image-wrap {
+      padding: 8px;
+      border-radius: 12px;
+    }
+    .crop-workspace img {
+      max-width: calc(100vw - 52px);
+      max-height: calc(100vh - 280px);
+    }
+    .crop-action-bar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .crop-action-group {
+      flex-direction: column-reverse;
+      align-items: stretch;
+    }
+    .signature-hero {
+      padding: 0 4px;
+      margin-bottom: 12px;
+    }
+    .signature-hero-box {
+      padding: 18px 16px 16px;
+      border-radius: 24px;
+    }
+    .signature-hero-heading {
+      font-size: 28px;
+    }
+    .signature-hero-copy {
+      font-size: 13px;
+      line-height: 1.6;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .nav-links {
+      width: calc(100vw - 20px);
+      right: 10px;
+      top: 66px;
+    }
+    .signature-hero-box {
+      padding: 14px 12px 12px;
+    }
+    .signature-hero-chip {
+      font-size: 10px;
+      padding: 6px 10px;
+    }
+    .signature-hero-heading {
+      font-size: 21px;
+    }
+    .signature-hero-copy {
+      font-size: 11px;
+    }
+    .signature-hero-tags {
+      display: none;
+    }
+    .signature-section:not(.has-uploaded) .upload-area {
+      min-height: 250px;
+      padding: 24px 14px;
+    }
+    .signature-section:not(.has-uploaded) .upload-area svg {
+      width: 54px;
+      height: 54px;
+    }
+    .signature-section:not(.has-uploaded) .upload-area p {
+      font-size: 20px;
+      margin: 12px 0 8px;
+    }
+    .signature-section:not(.has-uploaded) .upload-area .btn-choose {
+      width: 100%;
+      padding: 13px 16px;
+      font-size: 15px;
+    }
+    .preview-box {
+      min-height: 170px;
+    }
+    .preview {
+      max-height: 170px;
+    }
+    .slider-note {
+      font-size: 10px;
+      gap: 8px;
+    }
+    .rotate-actions {
+      flex-direction: column;
+    }
+    .crop-modal {
+      padding: 6px;
+    }
+    .crop-modal-card {
+      border-radius: 14px;
+      max-height: calc(100vh - 12px);
+    }
+    .crop-modal-head {
+      padding: 14px 12px;
+    }
+    .crop-modal-title {
+      font-size: 17px;
+    }
+    .crop-modal-subtitle,
+    .crop-action-info {
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .crop-workspace {
+      min-height: 220px;
+      max-height: calc(100vh - 210px);
+      padding: 10px;
+    }
+    .crop-workspace img {
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 260px);
+    }
+  }
+
+  /* Center placeholder text inside preview boxes */
+  .preview-box > span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.3;
+    pointer-events: none;
+    white-space: pre-line;
+  }
+</style>
+</head>
+<body>
+
+<!-- Maintenance notice removed -->
+
+<!-- Navigation Bar -->
+<nav>
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="images/gs-logo-horizontal.png" alt="GS DocSeva logo" class="nav-logo" onerror="this.style.display='none'">
+    </a>
+    <button class="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="exam-prep.html">Exam Prep</a></li>
+      <li><a href="resize.html">Resize</a></li>
+      <li><a href="convert.html">Convert</a></li>
+      <li><a href="signature.html" class="active">Signature</a></li>
+      <li><a href="privacy-policy.html">Privacy</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="signature-page-divider" aria-hidden="true"></div>
+        
+<div class="signature-container">
+  <section class="signature-hero">
+    <div class="signature-hero-box">
+      <span class="signature-hero-chip">Fast, Private, Form-Ready</span>
+      <div class="signature-hero-title">
+        <div class="signature-hero-iconset">
+          <div style="background:#fff; padding:8px; border-radius:14px; box-shadow:0 10px 24px rgba(15,23,42,0.08); border:1px solid rgba(254,215,170,0.95);">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="2" width="16" height="20" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+              <line x1="7" y1="6" x2="17" y2="6" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+              <line x1="7" y1="9" x2="14" y2="9" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M 7 15 Q 10 13, 13 15 T 17 15" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <div style="font-size:16px; color:#64748b;">→</div>
+          <div style="background:#fff; padding:8px; border-radius:14px; box-shadow:0 10px 24px rgba(16,185,129,0.12); border:1px solid rgba(134,239,172,0.95);">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 4 12 Q 8 8, 12 12 T 20 12" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <circle cx="18" cy="12" r="1.5" fill="#10b981"/>
+            </svg>
+          </div>
+        </div>
+        <h1 class="signature-hero-heading">GS DocSeva Signature Scan Tool</h1>
+      </div>
+      <p class="signature-hero-copy">Use the GS DocSeva signature scan tool to clean scanned signatures online, remove grey background, and create white background signature images for exam forms, applications, resumes, and document upload directly in your browser.</p>
+      <div class="signature-hero-tags" aria-label="Popular signature tool uses">
+        <span>Signature Cleaner</span>
+        <span>White Background</span>
+        <span>Exam Form Ready</span>
+        <span>Crop & Rotate</span>
+      </div>
+    </div>
+  </section>
+  
+  <div class="signature-section" id="signatureStage">
+    <!-- Column 0: Preview (Left) -->
+    <div>
+      <div id="signaturePreviewPanel" class="preview-panel">
+        <div class="preview-topbar">
+          <h3 style="margin:0;">Preview</h3>
+          <div class="preview-toggle" id="signaturePreviewToggle">
+            <button type="button" id="previewBeforeBtn" class="active" onclick="setSignaturePreviewMode('before')">Before</button>
+            <button type="button" id="previewAfterBtn" onclick="setSignaturePreviewMode('after')">After</button>
+          </div>
+        </div>
+        <div class="preview-meta" id="signaturePreviewMeta">Original scan preview</div>
+        
+        <!-- Original -->
+        <div class="preview-box">
+          <img id="signaturePreview" class="preview">
+          <span style="font-size: 11px; color: #94a3b8; text-align: center; position: absolute;">Original image<br>will appear here</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Column 1: Upload (Middle) -->
+    <div class="action-panel">
+      <div class="upload-area upload-lower" id="signatureUploadArea">
+        <div style="font-size: 40px; margin-bottom: 10px;">
+          <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: inline-block;">
+            <rect x="8" y="16" width="48" height="40" rx="4" fill="#e0e7ff" stroke="#667eea" stroke-width="2"/>
+            <path d="M20 36L28 28L36 36L44 28L52 36" stroke="#667eea" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="22" cy="26" r="3" fill="#fbbf24"/>
+            <path d="M32 8L32 24M32 8L28 12M32 8L36 12" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="32" cy="24" r="2" fill="#10b981"/>
+          </svg>
+        </div>
+        <p>Upload Your Photo</p>
+        <small>Click or drag &amp; drop • JPG, PNG, WebP</small>
+        <button type="button" id="chooseSigBtn" class="btn-choose">Choose file</button>
+        <input type="file" id="signatureFile" class="hidden-offscreen" accept="image/*" multiple>
+        <div class="upload-compact-note">Best result ke liye clear scan ya photo upload karein.</div>
+      </div>
+
+      <div id="changeUploadContainer" class="action-card compact" style="display:none; text-align:center;">
+        <button id="changeSigBtn" class="btn reset helper-btn">Add Another Pic</button>
+      </div>
+
+      <div id="sigFileListContainer" class="action-card selected-list-card" style="display:none;">
+        <h4 class="selected-title">Selected File</h4>
+        <div id="sigFileList" style="display:grid; gap:6px; font-size:11px;"></div>
+        <div style="margin-top:12px; padding-top:12px; border-top:1px solid #e2e8f0; display:grid; gap:8px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+            <div>
+              <div style="font-size:12px; font-weight:800; color:#334155;">Download Format</div>
+              <div style="font-size:11px; color:#64748b;">Keep the original format as default. Change it here if needed..</div>
+            </div>
+            <select id="signatureDownloadFormat" class="download-select" onchange="handleSignatureOptionChange()">
+              <option value="original" selected>Original</option>
+              <option value="jpeg">JPEG</option>
+              <option value="jpg">JPG</option>
+              <option value="png">PNG</option>
+            </select>
+          </div>
+          <div id="signatureGeneratedMeta" style="display:none; padding:10px 12px; border-radius:12px; background:#f8fafc; border:1px solid #e2e8f0;">
+            <div style="font-size:11px; font-weight:800; color:#334155; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:4px;">Current Output</div>
+            <div id="signatureGeneratedMetaText" style="font-size:12px; color:#475569; line-height:1.5;"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div id="signatureOutput"></div>
+    </div>
+
+    <!-- Column 2: Settings (Right) -->
+    <div>
+      <div class="controls-section">
+        <h3 style="margin: 0 0 15px 0;">Adjust Settings</h3>
+        
+        <div class="slider-row">
+          <div class="slider-header">
+            <span class="slider-label">Ink Strength</span>
+            <span class="slider-value" id="sigLevelLabel">Normal (188)</span>
+          </div>
+          <input type="range" id="sigThreshold" class="slider" min="120" max="230" value="188" step="1" oninput="updateSigLabel(this.value)">
+          <div class="slider-note">
+            <span>Lighter</span>
+            <span>Smoother live preview</span>
+            <span>Darker</span>
+          </div>
+        </div>
+        
+        <div class="chip-group">
+          <button class="chip" type="button" onclick="setSigLevel(168, 'Light')">Light</button>
+          <button class="chip" type="button" onclick="setSigLevel(188, 'Normal')">Normal</button>
+          <button class="chip" type="button" onclick="setSigLevel(206, 'Bold')">Bold</button>
+        </div>
+
+        <div class="rotate-row">
+          <div class="slider-header">
+            <span class="slider-label">Rotate</span>
+            <span class="slider-value" id="sigRotateLabel">0°</span>
+          </div>
+          <div class="rotate-actions">
+            <button class="rotate-btn" type="button" onclick="rotateSignature(-90)">↺ Left</button>
+            <button class="rotate-btn" type="button" onclick="resetSignatureRotation()">Reset</button>
+            <button class="rotate-btn" type="button" onclick="rotateSignature(90)">Right ↻</button>
+          </div>
+        </div>
+
+        <div class="rotate-row">
+          <div class="slider-header">
+            <span class="slider-label">Crop</span>
+            <span class="slider-value" id="sigCropLabel">Full image</span>
+          </div>
+          <div class="rotate-actions">
+            <button class="rotate-btn" type="button" onclick="startSignatureCrop()">Open Crop Tool</button>
+            <button class="rotate-btn" type="button" onclick="resetSignatureCrop()">Remove Crop</button>
+          </div>
+          <div style="font-size:11px; color:#64748b; margin-top:8px; line-height:1.5;">
+            Scanned image bade workspace me khulegi. Wahi se crop save hoga.
+          </div>
+        </div>
+        
+        <div class="controls">
+          <button class="btn" onclick="cleanSignature()">Download</button>
+          <button class="btn" style="background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);" onclick="openSignatureInResizeTool()">Resize Pic</button>
+          <button class="btn whatsapp" onclick="shareSignatureWhatsApp()">
+            <span style="vertical-align:middle; display:inline-block; margin-right:6px;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M16 6C10.477 6 6 10.477 6 16c0 2.037.613 3.93 1.665 5.51L6 26l4.646-1.61A9.94 9.94 0 0 0 16 26c5.523 0 10-4.477 10-10S21.523 6 16 6Zm5.07 13.07c-.21.59-1.23 1.16-1.7 1.23-.44.07-1.01.1-1.63-.1-.38-.12-.87-.28-1.5-.55-2.64-1.14-4.36-3.81-4.5-3.99-.13-.18-1.08-1.44-1.08-2.75 0-1.31.69-1.95.94-2.22.21-.22.46-.28.62-.28.16 0 .31.01.44.01.14 0 .33-.05.52.4.2.48.68 1.65.74 1.77.06.12.1.26.02.42-.08.16-.12.26-.23.4-.11.13-.23.29-.33.39-.11.11-.22.23-.1.45.13.22.58.96 1.25 1.56.86.77 1.59 1.01 1.81 1.13.22.12.35.1.48-.06.13-.16.55-.64.7-.86.15-.22.29-.18.48-.11.2.07 1.27.6 1.49.71.22.11.36.17.41.27.06.1.06.6-.15 1.19Z" fill="#fff"/></svg>
+            </span>
+            WhatsApp
+          </button>
+          <button class="btn reset" onclick="resetSignature()">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<section class="tool-hidden-while-working signature-bottom-info" style="max-width: 1120px; margin: 18px auto 0; padding: 0 12px 20px;">
+  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+    <div style="background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:18px; box-shadow:0 12px 28px rgba(15,23,42,0.05);">
+      <h2 style="margin:0 0 8px 0; font-size:18px; color:#0f172a;">Why Use This Signature Scan Tool?</h2>
+      <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">This GS DocSeva tool helps you convert a scanned signature into a clean white background signature for exam portals, job forms, document uploads, and online applications.</p>
+    </div>
+    <div style="background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:18px; box-shadow:0 12px 28px rgba(15,23,42,0.05);">
+      <h2 style="margin:0 0 8px 0; font-size:18px; color:#0f172a;">How It Works</h2>
+      <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Upload your signature photo, crop if needed, adjust ink strength, and download the processed result. Everything runs in your browser, so the process stays quick and private.</p>
+    </div>
+    <div style="background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:18px; box-shadow:0 12px 28px rgba(15,23,42,0.05);">
+      <h2 style="margin:0 0 8px 0; font-size:18px; color:#0f172a;">Best For</h2>
+      <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Useful for SSC, UPSC, Railway, Bank, BPSC, college forms, resumes, official applications, document submission, and any portal that asks for a clean signature image.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:18px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:20px; box-shadow:0 12px 28px rgba(15,23,42,0.05);">
+    <h2 style="margin:0 0 12px 0; font-size:20px; color:#0f172a;">Frequently Asked Questions</h2>
+    <div style="display:grid; gap:12px;">
+      <div>
+        <h3 style="margin:0 0 4px 0; font-size:15px; color:#1e293b;">Why does searching "GS DocSeva signature scan" open this page?</h3>
+        <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Because this page is the dedicated GS DocSeva signature scan tool for cleaning scanned signatures, removing grey background, and creating white background signature images online.</p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 4px 0; font-size:15px; color:#1e293b;">Can I make my signature background white online?</h3>
+        <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Yes. Upload the scanned signature and the tool will help remove grey background and create a cleaner white-background version.</p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 4px 0; font-size:15px; color:#1e293b;">Does the signature file get uploaded to a server?</h3>
+        <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">No. Processing is designed to happen inside your browser on your device during normal use.</p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 4px 0; font-size:15px; color:#1e293b;">Can I crop the signature before cleaning it?</h3>
+        <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Yes. Open the crop tool, select only the relevant signature area, and then continue with cleaning and download.</p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 4px 0; font-size:15px; color:#1e293b;">Can I resize the cleaned signature for exam forms?</h3>
+        <p style="margin:0; font-size:14px; line-height:1.7; color:#475569;">Yes. After cleaning the signature, use the Resize Pic button to open it in the resize tool and prepare it for exact KB requirements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="signatureCropModal" class="crop-modal" aria-hidden="true">
+  <div class="crop-modal-card">
+    <div class="crop-modal-head">
+      <p class="crop-modal-title">Crop Your Scanned Signature</p>
+      <p class="crop-modal-subtitle">Zoom in here and crop. Your color and rotation will remain the same.</p>
+    </div>
+    <div class="crop-workspace" id="signatureCropWorkspace">
+      <div class="crop-image-wrap">
+        <img id="signatureCropImage" alt="Crop signature preview">
+        <div id="signatureCropOverlay" class="crop-overlay" aria-hidden="true">
+          <div id="signatureCropSelection" class="crop-selection"></div>
+          <div id="signatureCropHint" class="crop-hint">Drag to select the signature area.</div>
+        </div>
+      </div>
+    </div>
+    <div class="crop-action-bar">
+      <div class="crop-action-info" id="signatureCropInfo">Tip: Leave a little extra white space around it so the final signature looks more natural..</div>
+      <div class="crop-action-group">
+        <button type="button" class="crop-action-btn" onclick="cancelSignatureCrop()">Cancel</button>
+        <button type="button" class="crop-action-btn" onclick="resetSignatureCrop()">Remove Crop</button>
+        <button type="button" class="crop-action-btn primary" onclick="applySignatureCrop()">Save Crop</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-content">
+    <p><strong>GS DocSeva</strong> — Free Government Exam Document Preparation Suite</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+    </div>
+    <div class="footer-divider"></div>
+    <div class="footer-bottom">
+      <p>© 2025 GS DocSeva. All rights reserved. | Your documents stay completely private</p>
+    </div>
+  </div>
+</footer>
+
+<script src="helpers.js"></script>
+<script>
+  const MAX_IMAGE_SIZE = 10 * 1024 * 1024; // 10MB
+  const SUPPORTED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/bmp'];
+  const MOBILE_SIGNATURE_MAX_DIMENSION = 1600;
+  const DESKTOP_SIGNATURE_MAX_DIMENSION = 2600;
+  const MOBILE_SIGNATURE_PREVIEW_DELAY = 160;
+  const DESKTOP_SIGNATURE_PREVIEW_DELAY = 70;
+  let signatureImage = null;
+  let signatureFileName = '';
+  let signatureFileInfo = '';
+  let blobUrls = [];
+  let signatureFiles = [];
+  let signatureSelectedIndices = [];
+  let signatureRotation = 0;
+  let signatureOriginalPreviewSrc = '';
+  let signatureProcessedPreviewSrc = '';
+  let signaturePreviewMode = 'before';
+  let signatureCrop = null;
+  let signatureCropRotation = 0;
+  let signatureCropDraft = null;
+  let signatureCropActive = false;
+  let signatureCropPointer = null;
+  let signaturePreviewFrame = null;
+  let signaturePreviewTimer = null;
+  let signatureAutoTrim = false;
+  let signatureOriginalFormat = 'png';
+  let signatureDownloadMime = 'image/png';
+  let signatureDownloadExtension = 'png';
+  let signatureBlobRenderToken = 0;
+
+  if (typeof window.showToast !== 'function') {
+    window.showToast = function(message) {
+      console.log(message);
+    };
+  }
+
+  function updateSigFileList() {
+    const container = document.getElementById('sigFileListContainer');
+    const fileList = document.getElementById('sigFileList');
+    if (signatureFiles.length === 0) {
+      container.style.display = 'none';
+      return;
+    }
+    container.style.display = 'block';
+    fileList.innerHTML = signatureFiles.map((f, i) => `
+      <label style="display:grid; grid-template-columns: 22px minmax(0,1fr) auto; align-items:center; gap:10px; padding:12px; background:${signatureSelectedIndices.includes(i) ? '#eef2ff' : '#ffffff'}; border-radius:10px; cursor:pointer; border:2px solid ${signatureSelectedIndices.includes(i) ? '#667eea' : '#e5e7eb'};">
+        <input type="checkbox" ${signatureSelectedIndices.includes(i) ? 'checked' : ''} onchange="toggleSigFileSelection(${i})" style="width:18px; height:18px; margin:0;">
+        <span style="min-width:0; font-size:13px; color:#1e293b; font-weight:600; line-height:1.4; overflow-wrap:anywhere;">${f.name}</span>
+        <span style="font-size:12px; color:#64748b; font-weight:700; white-space:nowrap;">${(f.size/1024).toFixed(1)}KB</span>
+      </label>
+    `).join('');
+  }
+
+
+  function toggleSigFileSelection(index) {
+    if (signatureSelectedIndices.includes(index)) {
+      signatureSelectedIndices = signatureSelectedIndices.filter(i => i !== index);
+    } else {
+      signatureSelectedIndices.push(index);
+    }
+    updateSigFileList();
+  }
+
+  function loadSampleSignature() {
+    // Short valid base64 sample image (1x1 px white)
+    const sampleDataUrl = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/w8AAgMBgA2Qb9cAAAAASUVORK5CYII=';
+    const originalPreview = document.getElementById('signaturePreview');
+    signatureAutoTrim = false;
+    signatureOriginalFormat = 'png';
+    signatureBlobRenderToken += 1;
+    lastSignatureBlob = null;
+    lastSignatureFileName = '';
+    const formatSelect = document.getElementById('signatureDownloadFormat');
+    if (formatSelect) formatSelect.value = 'original';
+    updateSignatureOptionHint();
+    signatureImage = new Image();
+    signatureImage.onload = function() {
+      if (originalPreview) {
+        signatureOriginalPreviewSrc = sampleDataUrl;
+        signatureProcessedPreviewSrc = '';
+        signaturePreviewMode = 'before';
+        refreshSignaturePreview();
+      }
+      signatureCrop = null;
+      signatureCropRotation = 0;
+      signatureCropDraft = null;
+      signatureCropActive = false;
+      signatureCropPointer = null;
+      setSignatureStage(true);
+      renderSignatureCropOverlay();
+      signatureFileInfo = '';
+      document.getElementById('signatureOutput').innerHTML = '';
+      document.getElementById('sigFileListContainer').style.display = 'none';
+      processSignature(false);
+      showToast('Sample signature loaded! Try cleaning it.', 'success');
+    };
+    signatureImage.src = sampleDataUrl;
+  }
+
+  function showLoading(elementId, message = 'Processing...') {
+    document.getElementById(elementId).innerHTML = `<div class="result-msg"><span class="spinner"></span>${message}</div>`;
+  }
+  function showSuccess(elementId, message) {
+    document.getElementById(elementId).innerHTML = `<div class="result-msg">✓ ${message}</div>`;
+  }
+  function showError(elementId, message) {
+    document.getElementById(elementId).innerHTML = `<div class="result-msg error">✖ ${message}</div>`;
+  }
+  function validateFileSize(file, maxSize) {
+    if (file.size > maxSize) {
+      const sizeMB = (maxSize / (1024 * 1024)).toFixed(1);
+      const fileSizeMB = (file.size / (1024 * 1024)).toFixed(1);
+      return { valid: false, error: `File size ${fileSizeMB}MB exceeds limit of ${sizeMB}MB` };
+    }
+    return { valid: true };
+  }
+  function validateFileType(file, validTypes) {
+    if (!validTypes.includes(file.type)) {
+      return { valid: false, error: 'Invalid file type. Please upload a valid format.' };
+    }
+    return { valid: true };
+  }
+  function formatFileSize(bytes) {
+    if (bytes === 0) return '0 Bytes';
+    const k = 1024;
+    const sizes = ['Bytes', 'KB', 'MB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(k));
+    return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+  }
+  function cleanupBlobUrls() {
+    blobUrls.forEach(url => URL.revokeObjectURL(url));
+    blobUrls = [];
+  }
+
+  function getSignatureTrimEnabled() {
+    return signatureAutoTrim;
+  }
+
+  function getSignatureDownloadFormat() {
+    const selected = document.getElementById('signatureDownloadFormat')?.value || 'original';
+    if (selected === 'original') return signatureOriginalFormat || 'png';
+    if (selected === 'jpg') return 'jpg';
+    if (selected === 'jpeg') return 'jpeg';
+    return 'png';
+  }
+
+  function getSignatureTransparentEnabled() {
+    return false;
+  }
+
+  function updateSignatureOptionHint() {
+    const formatSelect = document.getElementById('signatureDownloadFormat');
+    if (!formatSelect) return;
+    const originalLabel = (signatureOriginalFormat || 'png').toUpperCase();
+    const originalOption = formatSelect.querySelector('option[value="original"]');
+    if (originalOption) {
+      originalOption.textContent = `Original (${originalLabel})`;
+    }
+  }
+
+  function handleSignatureOptionChange() {
+    updateSignatureOptionHint();
+    if (signatureImage) {
+      scheduleSignaturePreview(false);
+    }
+  }
+
+  function isLikelyMobileSignatureDevice() {
+    return window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches;
+  }
+
+  function getSignatureSourceMaxDimension() {
+    return isLikelyMobileSignatureDevice() ? MOBILE_SIGNATURE_MAX_DIMENSION : DESKTOP_SIGNATURE_MAX_DIMENSION;
+  }
+
+  async function loadSignatureImageSource(dataUrl, preferredMime = 'image/png') {
+    const img = new Image();
+    img.decoding = 'async';
+
+    await new Promise((resolve, reject) => {
+      img.onload = resolve;
+      img.onerror = reject;
+      img.src = dataUrl;
+    });
+
+    const maxDimension = getSignatureSourceMaxDimension();
+    if (Math.max(img.width, img.height) <= maxDimension) {
+      return {
+        image: img,
+        dataUrl,
+        width: img.width,
+        height: img.height,
+        optimized: false
+      };
+    }
+
+    const scale = maxDimension / Math.max(img.width, img.height);
+    const nextWidth = Math.max(1, Math.round(img.width * scale));
+    const nextHeight = Math.max(1, Math.round(img.height * scale));
+    const canvas = document.createElement('canvas');
+    canvas.width = nextWidth;
+    canvas.height = nextHeight;
+    const ctx = canvas.getContext('2d');
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, 0, nextWidth, nextHeight);
+
+    const outputMime = preferredMime === 'image/png' ? 'image/png' : 'image/jpeg';
+    const optimizedDataUrl = canvas.toDataURL(outputMime, outputMime === 'image/jpeg' ? 0.92 : undefined);
+    const optimizedImage = new Image();
+    optimizedImage.decoding = 'async';
+
+    await new Promise((resolve, reject) => {
+      optimizedImage.onload = resolve;
+      optimizedImage.onerror = reject;
+      optimizedImage.src = optimizedDataUrl;
+    });
+
+    return {
+      image: optimizedImage,
+      dataUrl: optimizedDataUrl,
+      width: optimizedImage.width,
+      height: optimizedImage.height,
+      optimized: true
+    };
+  }
+
+  function setSignatureStage(uploaded) {
+    const stage = document.getElementById('signatureStage');
+    if (!stage) return;
+    stage.classList.toggle('has-uploaded', !!uploaded);
+    document.body.classList.toggle('tool-uploaded-signature', !!uploaded);
+    document.querySelectorAll('.tool-hidden-while-working').forEach((el) => {
+      el.style.display = uploaded ? 'none' : '';
+    });
+  }
+
+  function restoreOriginalSignaturePreview() {
+    const previewEl = document.getElementById('signaturePreview');
+    if (!previewEl || !signatureOriginalPreviewSrc) return;
+    signaturePreviewMode = 'before';
+    previewEl.src = signatureOriginalPreviewSrc;
+    previewEl.style.display = 'block';
+    updateSignaturePreviewToggle();
+  }
+
+  function getSignatureCanvasAtRotation(rotationDegrees = 0) {
+    const baseCanvas = document.createElement('canvas');
+    baseCanvas.width = signatureImage.width;
+    baseCanvas.height = signatureImage.height;
+    const baseCtx = baseCanvas.getContext('2d');
+    baseCtx.drawImage(signatureImage, 0, 0);
+
+    if (rotationDegrees === 0) {
+      return baseCanvas;
+    }
+
+    const rotatedCanvas = document.createElement('canvas');
+    const rotatedCtx = rotatedCanvas.getContext('2d');
+    const quarterTurns = ((rotationDegrees % 360) + 360) % 360;
+
+    if (quarterTurns === 90 || quarterTurns === 270) {
+      rotatedCanvas.width = baseCanvas.height;
+      rotatedCanvas.height = baseCanvas.width;
+    } else {
+      rotatedCanvas.width = baseCanvas.width;
+      rotatedCanvas.height = baseCanvas.height;
+    }
+
+    rotatedCtx.translate(rotatedCanvas.width / 2, rotatedCanvas.height / 2);
+    rotatedCtx.rotate((rotationDegrees * Math.PI) / 180);
+    rotatedCtx.drawImage(baseCanvas, -baseCanvas.width / 2, -baseCanvas.height / 2);
+    return rotatedCanvas;
+  }
+
+  function getSignatureRotatedCanvas() {
+    return getSignatureCanvasAtRotation(signatureRotation);
+  }
+
+  function syncSignatureBasePreview() {
+    if (!signatureImage) return;
+    signatureOriginalPreviewSrc = getSignatureRotatedCanvas().toDataURL('image/png');
+    if (signaturePreviewMode === 'before' || !signatureProcessedPreviewSrc) {
+      refreshSignaturePreview();
+    }
+  }
+
+  function updateSignaturePreviewToggle() {
+    const beforeBtn = document.getElementById('previewBeforeBtn');
+    const afterBtn = document.getElementById('previewAfterBtn');
+    const meta = document.getElementById('signaturePreviewMeta');
+    if (beforeBtn) beforeBtn.classList.toggle('active', signaturePreviewMode === 'before');
+    if (afterBtn) afterBtn.classList.toggle('active', signaturePreviewMode === 'after');
+    if (meta) {
+      if (signaturePreviewMode === 'after' && signatureProcessedPreviewSrc) {
+        meta.textContent = 'Processed signature preview';
+      } else {
+        meta.textContent = 'Original scan preview';
+      }
+    }
+  }
+
+  function refreshSignaturePreview() {
+    const previewEl = document.getElementById('signaturePreview');
+    if (!previewEl) return;
+    const showAfter = signaturePreviewMode === 'after' && !!signatureProcessedPreviewSrc;
+    if (showAfter) {
+      previewEl.src = signatureProcessedPreviewSrc;
+    } else if (signatureOriginalPreviewSrc) {
+      previewEl.src = signatureOriginalPreviewSrc;
+    } else {
+      previewEl.removeAttribute('src');
+      previewEl.style.display = 'none';
+    }
+    if (previewEl.getAttribute('src')) {
+      previewEl.style.display = 'block';
+    }
+    updateSignaturePreviewToggle();
+  }
+
+  function setSignaturePreviewMode(mode) {
+    signaturePreviewMode = mode === 'after' ? 'after' : 'before';
+    refreshSignaturePreview();
+  }
+
+  function getSignaturePreviewMetrics() {
+    const previewWrap = document.querySelector('.crop-image-wrap');
+    const preview = document.getElementById('signatureCropImage');
+    if (!previewWrap || !preview || !preview.src) return null;
+
+    const boxRect = previewWrap.getBoundingClientRect();
+    const imageRect = preview.getBoundingClientRect();
+    if (!imageRect.width || !imageRect.height) return null;
+
+    return {
+      left: imageRect.left - boxRect.left,
+      top: imageRect.top - boxRect.top,
+      width: imageRect.width,
+      height: imageRect.height
+    };
+  }
+
+  function clampCropPoint(clientX, clientY, metrics) {
+    return {
+      x: Math.min(metrics.left + metrics.width, Math.max(metrics.left, clientX)),
+      y: Math.min(metrics.top + metrics.height, Math.max(metrics.top, clientY))
+    };
+  }
+
+  function normalizeCropRect(rect, metrics) {
+    return {
+      x: Math.min(1, Math.max(0, (rect.left - metrics.left) / metrics.width)),
+      y: Math.min(1, Math.max(0, (rect.top - metrics.top) / metrics.height)),
+      width: Math.min(1, Math.max(0, rect.width / metrics.width)),
+      height: Math.min(1, Math.max(0, rect.height / metrics.height))
+    };
+  }
+
+  function denormalizeCropRect(rect, metrics) {
+    return {
+      left: metrics.left + rect.x * metrics.width,
+      top: metrics.top + rect.y * metrics.height,
+      width: rect.width * metrics.width,
+      height: rect.height * metrics.height
+    };
+  }
+
+  function updateSignatureCropLabel() {
+    const label = document.getElementById('sigCropLabel');
+    if (!label) return;
+    if (signatureCropDraft) {
+      label.textContent = 'Draft selected';
+    } else if (signatureCrop) {
+      label.textContent = 'Crop applied';
+    } else {
+      label.textContent = 'Full image';
+    }
+  }
+
+  function syncSignatureCropFocusMode() {
+    const modal = document.getElementById('signatureCropModal');
+    const shouldFocus = !!(signatureCropActive && signatureImage);
+    document.body.classList.toggle('crop-focus-active', shouldFocus);
+    if (modal) {
+      modal.classList.toggle('active', shouldFocus);
+      modal.setAttribute('aria-hidden', shouldFocus ? 'false' : 'true');
+    }
+  }
+
+  function renderSignatureCropOverlay() {
+    const overlay = document.getElementById('signatureCropOverlay');
+    const selection = document.getElementById('signatureCropSelection');
+    const hint = document.getElementById('signatureCropHint');
+    if (!overlay || !selection || !hint) return;
+
+    syncSignatureCropFocusMode();
+    overlay.classList.toggle('active', signatureCropActive);
+    hint.style.display = signatureCropActive ? 'block' : 'none';
+
+    const rect = signatureCropDraft || signatureCrop;
+    const metrics = getSignaturePreviewMetrics();
+    if (!rect || !metrics) {
+      selection.style.display = 'none';
+      updateSignatureCropLabel();
+      return;
+    }
+
+    const displayRect = denormalizeCropRect(rect, metrics);
+    selection.style.display = 'block';
+    selection.style.left = `${displayRect.left}px`;
+    selection.style.top = `${displayRect.top}px`;
+    selection.style.width = `${displayRect.width}px`;
+    selection.style.height = `${displayRect.height}px`;
+    updateSignatureCropLabel();
+  }
+
+  function startSignatureCrop() {
+    if (!signatureImage) {
+      showError('signatureOutput', 'Please upload a signature first');
+      return;
+    }
+    const visiblePreview = document.getElementById('signaturePreview');
+    const processedCanvas = buildProcessedSignatureCanvas(false);
+    const cropPreviewSrc = (visiblePreview && visiblePreview.src) ? visiblePreview.src : processedCanvas.toDataURL('image/png');
+    signatureProcessedPreviewSrc = cropPreviewSrc;
+    const cropImage = document.getElementById('signatureCropImage');
+    if (cropImage) {
+      cropImage.src = cropPreviewSrc;
+    }
+    signatureCropActive = true;
+    signatureCropDraft = signatureCrop ? { ...signatureCrop } : null;
+    renderSignatureCropOverlay();
+    document.getElementById('signatureOutput').innerHTML = '';
+  }
+
+  function applySignatureCrop() {
+    if (!signatureImage) {
+      showError('signatureOutput', 'Please upload a signature first');
+      return;
+    }
+    if (!signatureCropDraft) {
+      showError('signatureOutput', 'Please drag on the preview to select a crop area');
+      return;
+    }
+    signatureCrop = { ...signatureCropDraft };
+    signatureCropRotation = signatureRotation;
+    signatureCropDraft = null;
+    signatureCropActive = false;
+    syncSignatureCropFocusMode();
+    renderSignatureCropOverlay();
+    processSignature(false);
+  }
+
+  function cancelSignatureCrop() {
+    signatureCropDraft = null;
+    signatureCropActive = false;
+    signatureCropPointer = null;
+    syncSignatureCropFocusMode();
+    renderSignatureCropOverlay();
+  }
+
+  function resetSignatureCrop() {
+    signatureCrop = null;
+    signatureCropRotation = 0;
+    signatureCropDraft = null;
+    signatureCropActive = false;
+    signatureCropPointer = null;
+    setSignatureStage(false);
+    syncSignatureCropFocusMode();
+    renderSignatureCropOverlay();
+    if (signatureImage) {
+      processSignature(false);
+      document.getElementById('signatureOutput').innerHTML = '';
+    } else {
+      updateSignatureCropLabel();
+    }
+  }
+
+  function bindSignatureCropEvents() {
+    const overlay = document.getElementById('signatureCropOverlay');
+    if (!overlay) return;
+
+    overlay.addEventListener('pointerdown', (event) => {
+      if (!signatureCropActive) return;
+      const metrics = getSignaturePreviewMetrics();
+      if (!metrics) return;
+      const point = clampCropPoint(event.offsetX, event.offsetY, metrics);
+      signatureCropPointer = point;
+      signatureCropDraft = normalizeCropRect({ left: point.x, top: point.y, width: 0, height: 0 }, metrics);
+      overlay.setPointerCapture(event.pointerId);
+      renderSignatureCropOverlay();
+    });
+
+    overlay.addEventListener('pointermove', (event) => {
+      if (!signatureCropActive || !signatureCropPointer) return;
+      const metrics = getSignaturePreviewMetrics();
+      if (!metrics) return;
+      const point = clampCropPoint(event.offsetX, event.offsetY, metrics);
+      const left = Math.min(signatureCropPointer.x, point.x);
+      const top = Math.min(signatureCropPointer.y, point.y);
+      const width = Math.abs(point.x - signatureCropPointer.x);
+      const height = Math.abs(point.y - signatureCropPointer.y);
+      signatureCropDraft = normalizeCropRect({ left, top, width, height }, metrics);
+      renderSignatureCropOverlay();
+    });
+
+    const finishCropDrag = (event) => {
+      if (!signatureCropActive || !signatureCropPointer) return;
+      const metrics = getSignaturePreviewMetrics();
+      if (!metrics) {
+        signatureCropPointer = null;
+        return;
+      }
+      const point = clampCropPoint(event.offsetX, event.offsetY, metrics);
+      const left = Math.min(signatureCropPointer.x, point.x);
+      const top = Math.min(signatureCropPointer.y, point.y);
+      const width = Math.abs(point.x - signatureCropPointer.x);
+      const height = Math.abs(point.y - signatureCropPointer.y);
+      signatureCropPointer = null;
+      if (width < 12 || height < 12) {
+        signatureCropDraft = null;
+        renderSignatureCropOverlay();
+        showError('signatureOutput', 'Crop area is too small. Please drag a larger area.');
+        return;
+      }
+      signatureCropDraft = normalizeCropRect({ left, top, width, height }, metrics);
+      renderSignatureCropOverlay();
+    };
+
+    overlay.addEventListener('pointerup', finishCropDrag);
+    overlay.addEventListener('pointercancel', () => {
+      signatureCropPointer = null;
+    });
+  }
+
+  function getSignatureSourceCanvas() {
+    const cropBaseRotation = signatureCrop ? signatureCropRotation : 0;
+    const cropBaseCanvas = getSignatureCanvasAtRotation(cropBaseRotation);
+    const sourceCanvas = document.createElement('canvas');
+    let sx = 0;
+    let sy = 0;
+    let sw = cropBaseCanvas.width;
+    let sh = cropBaseCanvas.height;
+
+    if (signatureCrop) {
+      sx = Math.round(signatureCrop.x * cropBaseCanvas.width);
+      sy = Math.round(signatureCrop.y * cropBaseCanvas.height);
+      sw = Math.max(1, Math.round(signatureCrop.width * cropBaseCanvas.width));
+      sh = Math.max(1, Math.round(signatureCrop.height * cropBaseCanvas.height));
+    }
+
+    sourceCanvas.width = sw;
+    sourceCanvas.height = sh;
+    const sourceCtx = sourceCanvas.getContext('2d');
+    sourceCtx.drawImage(cropBaseCanvas, sx, sy, sw, sh, 0, 0, sw, sh);
+
+    const deltaRotation = ((signatureRotation - cropBaseRotation) % 360 + 360) % 360;
+    if (deltaRotation === 0) {
+      return sourceCanvas;
+    }
+
+    const finalCanvas = document.createElement('canvas');
+    const finalCtx = finalCanvas.getContext('2d');
+
+    if (deltaRotation === 90 || deltaRotation === 270) {
+      finalCanvas.width = sourceCanvas.height;
+      finalCanvas.height = sourceCanvas.width;
+    } else {
+      finalCanvas.width = sourceCanvas.width;
+      finalCanvas.height = sourceCanvas.height;
+    }
+
+    finalCtx.translate(finalCanvas.width / 2, finalCanvas.height / 2);
+    finalCtx.rotate((deltaRotation * Math.PI) / 180);
+    finalCtx.drawImage(sourceCanvas, -sourceCanvas.width / 2, -sourceCanvas.height / 2);
+    return finalCanvas;
+  }
+
+  function trimSignatureCanvas(canvas, transparentMode = false) {
+    const ctx = canvas.getContext('2d');
+    const { width, height } = canvas;
+    const imageData = ctx.getImageData(0, 0, width, height);
+    const data = imageData.data;
+    let minX = width;
+    let minY = height;
+    let maxX = -1;
+    let maxY = -1;
+
+    for (let y = 0; y < height; y++) {
+      for (let x = 0; x < width; x++) {
+        const index = (y * width + x) * 4;
+        const alpha = data[index + 3];
+        const gray = data[index];
+        const hasInk = transparentMode ? alpha > 18 : gray < 245;
+        if (!hasInk) continue;
+        if (x < minX) minX = x;
+        if (y < minY) minY = y;
+        if (x > maxX) maxX = x;
+        if (y > maxY) maxY = y;
+      }
+    }
+
+    if (maxX < minX || maxY < minY) {
+      return canvas;
+    }
+
+    const padding = Math.max(10, Math.round(Math.min(width, height) * 0.03));
+    minX = Math.max(0, minX - padding);
+    minY = Math.max(0, minY - padding);
+    maxX = Math.min(width - 1, maxX + padding);
+    maxY = Math.min(height - 1, maxY + padding);
+
+    const trimmedCanvas = document.createElement('canvas');
+    trimmedCanvas.width = Math.max(1, maxX - minX + 1);
+    trimmedCanvas.height = Math.max(1, maxY - minY + 1);
+    const trimmedCtx = trimmedCanvas.getContext('2d');
+    trimmedCtx.drawImage(canvas, minX, minY, trimmedCanvas.width, trimmedCanvas.height, 0, 0, trimmedCanvas.width, trimmedCanvas.height);
+    return trimmedCanvas;
+  }
+
+  function autoCleanSignature() {
+    if (!signatureImage) {
+      showError('signatureOutput', 'Please upload a signature first');
+      return;
+    }
+
+    const sourceCanvas = getSignatureSourceCanvas();
+    const ctx = sourceCanvas.getContext('2d');
+    const { data } = ctx.getImageData(0, 0, sourceCanvas.width, sourceCanvas.height);
+    const histogram = new Array(256).fill(0);
+
+    for (let i = 0; i < data.length; i += 4) {
+      const gray = Math.round(0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2]);
+      histogram[gray] += 1;
+    }
+
+    const total = sourceCanvas.width * sourceCanvas.height;
+    let sum = 0;
+    for (let i = 0; i < 256; i++) sum += i * histogram[i];
+
+    let sumB = 0;
+    let weightB = 0;
+    let maxVariance = 0;
+    let threshold = 188;
+
+    for (let i = 0; i < 256; i++) {
+      weightB += histogram[i];
+      if (weightB === 0) continue;
+      const weightF = total - weightB;
+      if (weightF === 0) break;
+      sumB += i * histogram[i];
+      const meanB = sumB / weightB;
+      const meanF = (sum - sumB) / weightF;
+      const variance = weightB * weightF * (meanB - meanF) * (meanB - meanF);
+      if (variance > maxVariance) {
+        maxVariance = variance;
+        threshold = i;
+      }
+    }
+
+    const tunedThreshold = Math.max(150, Math.min(214, threshold + 10));
+    document.getElementById('sigThreshold').value = tunedThreshold;
+    updateSigLabel(tunedThreshold, 'Auto');
+    document.getElementById('signatureOutput').innerHTML = '';
+  }
+
+  function fitSignatureToContent() {
+    if (!signatureImage) {
+      showError('signatureOutput', 'Please upload a signature first');
+      return;
+    }
+    signatureAutoTrim = true;
+    handleSignatureOptionChange();
+    document.getElementById('signatureOutput').innerHTML = '';
+  }
+
+  // Small UX wiring for mobile-friendly file selection and previews
+  (function() {
+    const sigFile = document.getElementById('signatureFile');
+    const chooseSigBtn = document.getElementById('chooseSigBtn');
+    const sigUploadArea = document.getElementById('signatureUploadArea');
+    const sigPreview = document.getElementById('signaturePreview');
+
+    if (chooseSigBtn && sigFile) chooseSigBtn.addEventListener('click', () => sigFile.click());
+    if (sigUploadArea && sigFile) sigUploadArea.addEventListener('click', (e) => { if (!e.target.closest('#chooseSigBtn')) sigFile.click(); });
+
+    if (sigPreview) {
+      sigPreview.addEventListener('load', () => { sigPreview.style.display = 'block'; const ph = sigPreview.nextElementSibling; if (ph) ph.style.display = 'none'; });
+      sigPreview.addEventListener('error', () => { sigPreview.style.display = 'none'; const ph = sigPreview.nextElementSibling; if (ph) ph.style.display = 'block'; });
+    }
+
+    if (sigFile) sigFile.addEventListener('change', function() { setTimeout(() => { try { this.value = this.value ? this.value : ''; } catch(e){} }, 300); });
+  })();
+
+  document.getElementById('signatureFile').addEventListener('change', function(e) {
+    const files = e.target.files;
+    if (!files || files.length === 0) return;
+    signatureFiles = Array.from(files);
+    signatureSelectedIndices = signatureFiles.map((_, i) => i);
+    signatureAutoTrim = false;
+    signatureBlobRenderToken += 1;
+    lastSignatureBlob = null;
+    lastSignatureFileName = '';
+    const firstType = (signatureFiles[0].type || '').toLowerCase();
+    const firstName = signatureFiles[0].name.toLowerCase();
+    signatureOriginalFormat = firstType.includes('png') || firstName.endsWith('.png') ? 'png' : (firstName.endsWith('.jpg') ? 'jpg' : (firstName.endsWith('.jpeg') ? 'jpeg' : 'png'));
+    const formatSelect = document.getElementById('signatureDownloadFormat');
+    if (formatSelect) formatSelect.value = 'original';
+    updateSignatureOptionHint();
+    updateSigFileList();
+    if (signatureFiles.length > 0) {
+      signatureFileName = signatureFiles[0].name.replace(/\.[^.]+$/, '');
+      document.getElementById('signatureOutput').innerHTML = '';
+      const reader = new FileReader();
+      reader.onload = async function(event) {
+        try {
+          const preferredMime = (signatureFiles[0].type || '').toLowerCase().includes('png') ? 'image/png' : 'image/jpeg';
+          const loadedSource = await loadSignatureImageSource(event.target.result, preferredMime);
+          signatureImage = loadedSource.image;
+          signatureOriginalPreviewSrc = loadedSource.dataUrl;
+          signatureProcessedPreviewSrc = '';
+          signaturePreviewMode = 'before';
+          refreshSignaturePreview();
+          signatureCrop = null;
+          signatureCropRotation = 0;
+          signatureCropDraft = null;
+          signatureCropActive = false;
+          signatureCropPointer = null;
+          setSignatureStage(true);
+          syncSignatureCropFocusMode();
+          renderSignatureCropOverlay();
+          signatureFileInfo = loadedSource.optimized ? `Optimized for smoother editing (${loadedSource.width}x${loadedSource.height}px)` : '';
+          document.getElementById('signatureOutput').innerHTML = '';
+          scheduleSignaturePreview(false);
+          // Hide the big upload box after a file is loaded and show a compact re-upload button instead
+          const uploadArea = document.getElementById('signatureUploadArea');
+          const changeContainer = document.getElementById('changeUploadContainer');
+          if (uploadArea) uploadArea.style.display = 'none';
+          if (changeContainer) changeContainer.style.display = 'block';
+          // Scroll controls into view so user can adjust ink immediately
+          const controls = document.querySelector('.controls-section');
+          if (controls) controls.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // focus the slider for quick access
+          const slider = document.getElementById('sigThreshold'); if (slider) slider.focus();
+        } catch (error) {
+          console.error('Signature image load failed:', error);
+          showError('signatureOutput', 'Error loading image. Please try a smaller or clearer file.');
+        }
+      };
+      reader.onerror = function() {
+        showError('signatureOutput', 'Error reading file. Please try again.');
+      };
+      reader.readAsDataURL(signatureFiles[0]);
+    }
+  });
+
+  const signatureUploadArea = document.getElementById('signatureFile').parentElement;
+  ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+    signatureUploadArea.addEventListener(eventName, preventDefaults, false);
+  });
+  ['dragenter', 'dragover'].forEach(eventName => {
+    signatureUploadArea.addEventListener(eventName, () => signatureUploadArea.classList.add('dragover'));
+  });
+  ['dragleave', 'drop'].forEach(eventName => {
+    signatureUploadArea.addEventListener(eventName, () => signatureUploadArea.classList.remove('dragover'));
+  });
+  signatureUploadArea.addEventListener('drop', (e) => {
+    const dt = e.dataTransfer;
+    const files = dt.files;
+    if (!files || !files.length) return;
+    document.getElementById('signatureFile').files = files;
+    const event = new Event('change', { bubbles: true });
+    document.getElementById('signatureFile').dispatchEvent(event);
+  });
+
+  // Change image / show upload area button
+  const changeSigBtn = document.getElementById('changeSigBtn');
+  if (changeSigBtn) changeSigBtn.addEventListener('click', () => {
+    const uploadArea = document.getElementById('signatureUploadArea');
+    const sigFile = document.getElementById('signatureFile');
+    const changeContainer = document.getElementById('changeUploadContainer');
+    if (uploadArea) uploadArea.style.display = 'none';
+    if (changeContainer) changeContainer.style.display = 'block';
+    if (sigFile) sigFile.click();
+  });
+
+  // Paste-from-clipboard support
+  document.addEventListener('paste', (e) => {
+    const files = e.clipboardData?.files;
+    if (!files || !files.length) return;
+    document.getElementById('signatureFile').files = files;
+    const event = new Event('change', { bubbles: true });
+    document.getElementById('signatureFile').dispatchEvent(event);
+    document.getElementById('signatureOutput').innerHTML = '';
+  });
+
+  function preventDefaults(e) { e.preventDefault(); e.stopPropagation(); }
+
+  function describeSigLevel(val) {
+    const num = Number(val);
+    if (num <= 172) return 'Light';
+    if (num >= 202) return 'Bold';
+    return 'Normal';
+  }
+  function updateSignatureSliderFill(val) {
+    const slider = document.getElementById('sigThreshold');
+    if (!slider) return;
+    const min = Number(slider.min) || 0;
+    const max = Number(slider.max) || 100;
+    const percent = ((Number(val) - min) / (max - min)) * 100;
+    slider.style.setProperty('--slider-fill', `${Math.max(0, Math.min(100, percent))}%`);
+  }
+  function scheduleSignaturePreview(forceNormalPreset = false) {
+    if (!signatureImage) return;
+    if (signaturePreviewFrame !== null) cancelAnimationFrame(signaturePreviewFrame);
+    if (signaturePreviewTimer !== null) clearTimeout(signaturePreviewTimer);
+    const delay = isLikelyMobileSignatureDevice() ? MOBILE_SIGNATURE_PREVIEW_DELAY : DESKTOP_SIGNATURE_PREVIEW_DELAY;
+    signaturePreviewTimer = window.setTimeout(() => {
+      signaturePreviewTimer = null;
+      signaturePreviewFrame = requestAnimationFrame(() => {
+        signaturePreviewFrame = null;
+        processSignature(false, forceNormalPreset);
+      });
+    }, delay);
+  }
+  function updateSigLabel(val, labelOverride) {
+    const label = labelOverride || describeSigLevel(val);
+    document.getElementById('sigLevelLabel').textContent = `${label} (${val})`;
+    updateSignatureSliderFill(val);
+    if (signatureImage) {
+      scheduleSignaturePreview(false);
+    }
+  }
+  function setSigLevel(val, label) {
+    const slider = document.getElementById('sigThreshold');
+    slider.value = val;
+    updateSigLabel(val, label);
+    // When "Normal" is clicked, force the standard preset so output stays consistent across images
+    scheduleSignaturePreview(label === 'Normal');
+  }
+
+  function updateRotationLabel() {
+    const label = document.getElementById('sigRotateLabel');
+    if (label) label.textContent = `${signatureRotation}°`;
+  }
+
+  function rotateSignature(delta) {
+    signatureRotation = (signatureRotation + delta + 360) % 360;
+    updateRotationLabel();
+    if (signatureImage) {
+      syncSignatureBasePreview();
+      processSignature(false);
+    }
+  }
+
+  function resetSignatureRotation() {
+    signatureRotation = 0;
+    updateRotationLabel();
+    if (signatureImage) {
+      syncSignatureBasePreview();
+      processSignature(false);
+    }
+  }
+
+  function buildProcessedSignatureCanvas(forceNormalPreset = false) {
+    const threshold = forceNormalPreset ? 188 : Number(document.getElementById('sigThreshold').value);
+    const transparentMode = getSignatureTransparentEnabled();
+    const sourceCanvas = getSignatureSourceCanvas();
+    const sourceCtx = sourceCanvas.getContext('2d');
+
+    const imageData = sourceCtx.getImageData(0, 0, sourceCanvas.width, sourceCanvas.height);
+    const data = imageData.data;
+    const softness = forceNormalPreset ? 20 : 24;
+    const sliderOffset = threshold - 188;
+    const intensityBoost = sliderOffset / 38;
+
+    for (let i = 0; i < data.length; i += 4) {
+      const r = data[i];
+      const g = data[i + 1];
+      const b = data[i + 2];
+      const gray = 0.299 * r + 0.587 * g + 0.114 * b;
+
+      const normalized = (threshold + softness - gray) / (2 * softness);
+      const clamped = Math.max(0, Math.min(1, normalized));
+      const smoothAlpha = clamped * clamped * (3 - 2 * clamped);
+      const shapedAlpha = Math.pow(smoothAlpha, intensityBoost >= 0 ? 0.92 - intensityBoost * 0.18 : 0.92 - intensityBoost * 0.1);
+
+      const darkInk = 28 - intensityBoost * 18;
+      const lightInk = 255 - shapedAlpha * (205 + intensityBoost * 18);
+      const ink = Math.max(12, Math.min(255, shapedAlpha > 0.08 ? Math.min(lightInk, darkInk + (1 - shapedAlpha) * 180) : 255));
+
+      data[i] = data[i + 1] = data[i + 2] = Math.round(ink);
+      data[i + 3] = transparentMode ? Math.round(shapedAlpha * 255) : 255;
+    }
+
+    sourceCtx.putImageData(imageData, 0, 0);
+
+    return getSignatureTrimEnabled() ? trimSignatureCanvas(sourceCanvas, transparentMode) : sourceCanvas;
+  }
+
+  function cacheCurrentSignatureBlob(canvas) {
+    const token = ++signatureBlobRenderToken;
+    const nextFileName = appendBrand(`${signatureFileName || 'signature'}-clean.${signatureDownloadExtension}`);
+    canvas.toBlob(blob => {
+      if (!blob || token !== signatureBlobRenderToken) return;
+      lastSignatureBlob = blob;
+      lastSignatureFileName = nextFileName;
+      updateSignatureGeneratedMeta(blob, canvas);
+    }, signatureDownloadMime, signatureDownloadMime === 'image/jpeg' ? 0.92 : undefined);
+  }
+
+  function updateSignatureGeneratedMeta(blob, canvas) {
+    const wrap = document.getElementById('signatureGeneratedMeta');
+    const text = document.getElementById('signatureGeneratedMetaText');
+    if (!wrap || !text) return;
+    if (!blob || !canvas) {
+      wrap.style.display = 'none';
+      text.textContent = '';
+      return;
+    }
+    const formatLabel = signatureDownloadExtension.toUpperCase();
+    text.textContent = `${formatLabel} • ${formatFileSize(blob.size)} • ${canvas.width}x${canvas.height}px`;
+    wrap.style.display = 'block';
+  }
+
+  function processSignature(shouldDownload = true, forceNormalPreset = false) {
+    if (!signatureImage) {
+      showError('signatureOutput', 'Please upload a signature first');
+      return;
+    }
+
+    if (shouldDownload) {
+      showLoading('signatureOutput', 'Cleaning signature...');
+    }
+
+    const canvas = buildProcessedSignatureCanvas(forceNormalPreset);
+    signatureProcessedPreviewSrc = canvas.toDataURL('image/png');
+    const selectedFormat = getSignatureDownloadFormat();
+    signatureDownloadMime = getSignatureTransparentEnabled() ? 'image/png' : ((selectedFormat === 'jpeg' || selectedFormat === 'jpg') ? 'image/jpeg' : 'image/png');
+    signatureDownloadExtension = signatureDownloadMime === 'image/jpeg' ? selectedFormat : 'png';
+    if (shouldDownload || !isLikelyMobileSignatureDevice()) {
+      cacheCurrentSignatureBlob(canvas);
+    } else {
+      lastSignatureBlob = null;
+      lastSignatureFileName = '';
+      updateSignatureGeneratedMeta(null, null);
+    }
+    if (!signatureCropActive) {
+      signaturePreviewMode = 'after';
+      refreshSignaturePreview();
+    }
+
+    if (!shouldDownload) {
+      document.getElementById('signatureOutput').innerHTML = '';
+      renderSignatureCropOverlay();
+      return;
+    }
+
+    canvas.toBlob(blob => {
+      if (!blob) {
+        showError('signatureOutput', 'Error creating cleaned signature.');
+        return;
+      }
+      
+      lastSignatureBlob = blob;
+      lastSignatureFileName = appendBrand(`${signatureFileName || 'signature'}-clean.${signatureDownloadExtension}`);
+      updateSignatureGeneratedMeta(blob, canvas);
+      
+      const url = URL.createObjectURL(blob);
+      blobUrls.push(url);
+
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = lastSignatureFileName;
+      a.click();
+
+      setTimeout(() => {
+        URL.revokeObjectURL(url);
+        blobUrls = blobUrls.filter(u => u !== url);
+      }, 1000);
+
+      document.getElementById('signatureOutput').innerHTML = `<div class="result-msg">✓ Downloaded as ${signatureDownloadExtension.toUpperCase()}</div>`;
+    }, signatureDownloadMime, signatureDownloadMime === 'image/jpeg' ? 0.92 : undefined);
+  }
+
+  function cleanSignature() { 
+    if (signatureFiles.length > 1) {
+      processSelectedSignatures(true);
+    } else {
+      processSignature(true);
+    }
+  }
+
+  async function processSelectedSignatures(shouldDownload = true) {
+    if (signatureFiles.length === 0) {
+      showError('signatureOutput', 'Please upload signatures first');
+      return;
+    }
+    if (signatureSelectedIndices.length === 0) {
+      showError('signatureOutput', 'Please select at least one signature');
+      return;
+    }
+    const totalSelected = signatureSelectedIndices.length;
+    for (let idx = 0; idx < signatureSelectedIndices.length; idx++) {
+      const fileIndex = signatureSelectedIndices[idx];
+      const file = signatureFiles[fileIndex];
+      signatureFileName = file.name.replace(/\.[^.]+$/, '');
+      await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = function(event) {
+          signatureImage = new Image();
+          signatureImage.onload = function() {
+            processSignatureBatch(shouldDownload, idx + 1, totalSelected);
+            resolve();
+          };
+          signatureImage.src = event.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+    if (shouldDownload) {
+      showLoading('signatureOutput', '');
+      document.getElementById('signatureOutput').innerHTML = `<div class="result-msg">✓ Batch Complete! Processed ${totalSelected} signature(s)</div>`;
+    }
+  }
+
+  function processSignatureBatch(shouldDownload, currentNum, totalNum) {
+    if (!signatureImage) return;
+    const canvas = buildProcessedSignatureCanvas(false);
+    const selectedFormat = getSignatureDownloadFormat();
+    const format = getSignatureTransparentEnabled() ? 'image/png' : ((selectedFormat === 'jpeg' || selectedFormat === 'jpg') ? 'image/jpeg' : 'image/png');
+    const extension = format === 'image/jpeg' ? selectedFormat : 'png';
+    if (shouldDownload) {
+      showLoading('signatureOutput', `Processing ${currentNum}/${totalNum}...`);
+      canvas.toBlob(blob => {
+        if (!blob) return;
+        const url = URL.createObjectURL(blob);
+        blobUrls.push(url);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = appendBrand(`${signatureFileName || 'signature'}-clean.${extension}`);
+        a.click();
+        setTimeout(() => {
+          URL.revokeObjectURL(url);
+          blobUrls = blobUrls.filter(u => u !== url);
+        }, 1000);
+      }, format, format === 'image/jpeg' ? 0.92 : undefined);
+    }
+  }
+
+  function resetSignature() {
+    const sigElem = document.getElementById('signatureFile'); if (sigElem) sigElem.value = '';
+    const sp = document.getElementById('signaturePreview'); if (sp) sp.style.display = 'none';
+    const sout = document.getElementById('signatureOutput'); if (sout) sout.innerHTML = '';
+    const flc = document.getElementById('sigFileListContainer'); if (flc) flc.style.display = 'none';
+    const fl = document.getElementById('sigFileList'); if (fl) fl.innerHTML = '';
+    updateSignatureGeneratedMeta(null, null);
+    signatureImage = null;
+    signatureFileName = '';
+    signatureFileInfo = '';
+    signatureFiles = [];
+    signatureSelectedIndices = [];
+    signatureRotation = 0;
+    signatureOriginalPreviewSrc = '';
+    signatureProcessedPreviewSrc = '';
+    signaturePreviewMode = 'before';
+    signatureCrop = null;
+    signatureCropRotation = 0;
+    signatureCropDraft = null;
+    signatureCropActive = false;
+    signatureCropPointer = null;
+    signatureAutoTrim = false;
+    signatureBlobRenderToken += 1;
+    if (signaturePreviewFrame !== null) cancelAnimationFrame(signaturePreviewFrame);
+    if (signaturePreviewTimer !== null) clearTimeout(signaturePreviewTimer);
+    signaturePreviewFrame = null;
+    signaturePreviewTimer = null;
+    syncSignatureCropFocusMode();
+    updateRotationLabel();
+    renderSignatureCropOverlay();
+    updateSignatureCropLabel();
+    updateSignaturePreviewToggle();
+    const formatSelect = document.getElementById('signatureDownloadFormat');
+    signatureOriginalFormat = 'png';
+    if (formatSelect) formatSelect.value = 'original';
+    updateSignatureOptionHint();
+    cleanupBlobUrls();
+    const uploadArea = document.getElementById('signatureUploadArea');
+    const changeContainer = document.getElementById('changeUploadContainer');
+    if (uploadArea) uploadArea.style.display = 'block';
+    if (changeContainer) changeContainer.style.display = 'none';
+  }
+
+  // WhatsApp Share Function
+  let lastSignatureBlob = null;
+  let lastSignatureFileName = '';
+
+  async function shareSignatureWhatsApp() {
+    if (!signatureImage) {
+      alert('Please upload a signature first!');
+      return;
+    }
+    if (!lastSignatureBlob) {
+      processSignature(false);
+      alert('Preview ready ho raha hai. 1 second baad WhatsApp button dobara dabayein.');
+      return;
+    }
+    
+    try {
+      const file = new File([lastSignatureBlob], lastSignatureFileName, { type: signatureDownloadMime });
+      
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({
+          files: [file],
+          title: 'Cleaned Signature',
+          text: 'Check out my cleaned signature from GS DocSeva!'
+        });
+        return;
+      }
+      
+      // Fallback
+      const url = URL.createObjectURL(lastSignatureBlob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = lastSignatureFileName;
+      a.click();
+      
+      const message = 'I cleaned my signature using GS DocSeva! Check it out at https://gsdocseva.com';
+      const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+      window.open(whatsappUrl, '_blank');
+    } catch (error) {
+      console.error('Share error:', error);
+    }
+  }
+
+  function openSignatureInResizeTool() {
+    if (!signatureImage) {
+      alert('Please upload a signature first!');
+      return;
+    }
+    if (!lastSignatureBlob) {
+      processSignature(false);
+      alert('Preview ready ho raha hai. 1 second baad Resize Pic dabayein.');
+      return;
+    }
+    const reader = new FileReader();
+    const nextName = lastSignatureFileName || appendBrand(`${signatureFileName || 'signature'}-clean.${signatureDownloadExtension}`);
+    reader.onload = function() {
+      try {
+        sessionStorage.setItem('gsdocsevaResizePrefill', JSON.stringify({
+          dataUrl: reader.result,
+          name: nextName,
+          type: signatureDownloadMime,
+          source: 'signature'
+        }));
+      } catch (error) {
+        console.error('Resize handoff storage failed:', error);
+        alert('Image handoff failed. Please try again.');
+        return;
+      }
+      window.location.href = 'resize.html?from=signature';
+    };
+    reader.readAsDataURL(lastSignatureBlob);
+  }
+
+  window.addEventListener('beforeunload', cleanupBlobUrls);
+  window.addEventListener('resize', renderSignatureCropOverlay);
+  bindSignatureCropEvents();
+  updateSignatureCropLabel();
+  updateSignaturePreviewToggle();
+  updateSignatureSliderFill(document.getElementById('sigThreshold')?.value || 188);
+  updateSignatureOptionHint();
+  setSignatureStage(false);
+  const signatureCropModal = document.getElementById('signatureCropModal');
+  if (signatureCropModal) {
+    signatureCropModal.addEventListener('click', (event) => {
+      if (event.target === signatureCropModal && signatureCropActive) {
+        cancelSignatureCrop();
+      }
+    });
+  }
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && signatureCropActive) {
+      cancelSignatureCrop();
+    }
+  });
+
+  // Navigation toggle
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  if (navToggle) {
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+# Netlify Configuration File
+
+[build]
+  # No build command needed for static site
+  command = "echo 'Static site - no build needed'"
+  publish = "."
+
+[context.production]
+  # Production environment settings
+  command = "echo 'Deploying to production'"
+  publish = "."
+
+# Redirect all traffic to HTTPS
+[[redirects]]
+  from = "http://*"
+  to = "https://:splat"
+  status = 301
+  force = true
+
+# Handle single page application - fallback to index.html for unknown routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Cache headers for static assets
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    X-XSS-Protection = "1; mode=block"
+
+# More aggressive caching for assets
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/libs/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/favicons/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/style.min.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+

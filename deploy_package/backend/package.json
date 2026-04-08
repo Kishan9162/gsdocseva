@@ -1,0 +1,16 @@
+{
+  "name": "gsdocseva-spec-fetcher",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.0.3",
+    "cors": "^2.8.5",
+    "sharp": "^0.34.3"
+  }
+}
